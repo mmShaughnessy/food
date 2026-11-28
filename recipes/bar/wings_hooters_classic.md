@@ -78,3 +78,47 @@ Ideas for taking these further, mostly by getting the skin drier before it cooks
 ### Plan for next time
 - **Day before (or two):** Salt (plus baking powder, if using), rack them uncovered in the fridge, fan on if you have one.
 - **Cook day:** Bread, rest 10 min, oil right before cooking, then follow the Steps above.
+
+## Finding New Sauce
+
+### Where this recipe sits
+- **Spice level:** **1.5–2 (Mild-to-Classic Medium)** on the 1–5 wing scale. Frank's RedHot (~450 SHU straight) cut with a full stick of butter (~43% butter by volume) softens the heat considerably; the ½ tsp cayenne in the breading adds a light background warmth.
+- **Genre / Region:** Classic **Western NY / pub-style Buffalo** (vinegar-cayenne + real butter + Worcestershire).
+- **Breaded-wing note:** The flour crust acts like a sponge, so **thicker, glossy sauces** and **craft hot sauces whisked into real butter** cling well without turning the crust soggy as fast as thin, watery vinegar sauces.
+
+### Genres
+- **Classic Buffalo (Vinegar + Cayenne + Fat):** Bright, tangy, pepper-forward, butter-emulsified.
+- **Savory / Buttery / Herb:** Garlic parmesan (wet or dry-tossed), lemon pepper *wet*, garlic-black pepper butter, Old Bay butter.
+- **Sweet-Heat / Glazed:** Hot honey, mango habanero, honey-buffalo, "gold" (honey-mustard + buffalo), Thai sweet chili.
+- **Smoky / BBQ-Hybrid:** Smoky chipotle-buffalo, Carolina gold (mustard BBQ), Kansas City sweet-smoke, Alabama white.
+- **Asian / Umami Glazes:** Korean *yangnyeom* (gochujang-garlic-sweet), soy-garlic, Vietnamese fish-sauce caramel, Sichuan chili crisp / *mala*.
+- **Spiced / Tropical:** Jamaican jerk (scotch bonnet, allspice, thyme), peri-peri (bird's eye chili, lemon, garlic), Bajan mustard-pepper.
+- **Spiced Oil / Dry-to-Wet:** Nashville hot (spiced oil), Cajun butter.
+
+### Regions
+- **Western NY / Buffalo:** Vinegar-cayenne + real butter, high-cling pub sauces, Cajun-honey-butter hybrids, and "pit" (char-grilled after saucing).
+- **Atlanta & The South:** Lemon pepper *wet*, hot honey, Nashville hot oil, Carolina gold, Alabama white.
+- **Midwest / Rust Belt (Pittsburgh, Chicago, Ohio):** Thicker, clingier pub sauces—heavy garlic-parm, "stingin' honey garlic," and buffalo-BBQ/mustard hybrids.
+- **Louisiana / Gulf Coast:** Fermented pepper bases (cayenne, tabasco, habanero) ideal for making upgraded Buffalo sauce with real butter at home.
+- **East & Southeast Asia:** Ultra-glossy, sticky umami glazes (gochujang, soy-garlic, fish-sauce caramel, chili crisp).
+- **Caribbean & Peri-Peri Belt:** Fruity, aromatic heat—scotch bonnet/habanero or bird's eye chili paired with citrus, allspice, garlic, or yellow mustard.
+
+### Spice Scale (1–5)
+| Level | Label | Typical Peppers / Styles | Wing Reality Check |
+| :---: | :--- | :--- | :--- |
+| **1** | **Mild / Savory** | Black pepper, paprika, garlic parm, soy-garlic, honey BBQ | Zero sweat; all about richness, acid, and crust. |
+| **2** | **Classic Medium** | Cayenne + butter *(this recipe: ~1.5–2)*, mild gochujang, mild peri-peri | Everyday Buffalo—pleasant tingle, easy to eat 12+. |
+| **3** | **Hot (Sweet Spot)** | Aged cayenne/Fresno, chili crisp, Nashville hot, mild habanero | Real burn + endorphins, still balanced and craveable. |
+| **4** | **Extra Hot** | Habanero, scotch bonnet, bird's eye, craft extra-hot | Sweat-inducing, fruity/floral complexity; 4–6 wings is plenty. |
+| **5** | **Superhot** | Ghost, scorpion, reaper | More stunt/accent than dinner, unless from a top craft maker. |
+
+### How to Research & Vet Online Sauces
+- **The label filter:**
+  - **Green flags:** Named peppers first (aged cayenne, red jalapeño, Fresno, habanero, scotch bonnet), real vinegar, garlic/onion/spices, short recognizable list.
+  - **Red flags:** Water, soybean/canola oil, "natural butter flavor," corn syrup, or heavy gums at the top of the list.
+  - **Butter trick:** Shelf-stable pre-mixed "wing sauces" usually rely on oil and artificial butter flavor so they don't separate. Often the best upgrade is buying a great small-batch pepper sauce and whisking it into real melted unsalted butter.
+- **High-signal places to look (skip Amazon Top Sellers):**
+  - `r/wings` and `r/hotsauce` (search for *"best bottled wing sauce"*, *"better than Frank's"*, and *"Western NY / Buffalo local sauces"*).
+  - Curated craft hot sauce shops (e.g., **Heat Hot Sauce Shop**, **Heatonist**) to filter by pepper/heat and buy sampler packs.
+  - Regional wing institutions (especially Western NY & Pittsburgh) that bottle and ship their house sauces directly.
+- **Run a tasting flight:** Order **4–6 bottles** across 2–3 target lanes, cook one batch of plain wings, toss in separate bowls, and score on **cling**, **acid/fat/heat balance**, **depth**, and **repeatability** (*"would I eat 10 of these?"*).

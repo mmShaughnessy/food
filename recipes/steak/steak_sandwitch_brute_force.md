@@ -60,12 +60,17 @@ Ideas for a deeper, steakhouse-level crust, inspired by Bavette's and Boeufhaus 
 ### 3. Go hotter (Chicago-style char)
 - **What:** Aim for an aggressive, near-black crust while the inside stays rare. Steakhouse broilers run much hotter than a home pan, so get cast iron properly smoking, or use a grill turned all the way up.
 
-### 4. Butter baste
-- **What:** In the last minute of the sear, add butter, garlic and thyme and spoon the foaming butter over the steak.
+### 4. Garlic & thyme butter baste
+- **What:** In the last minute of the sear, drop in butter, crushed garlic cloves and fresh thyme sprigs, tilt the pan, and spoon the foaming butter over the steak.
+- **Why:** Deepens the crust colour and adds classic steakhouse aroma right before resting.
 
 ### 5. Overnight dry brine
 - **What:** Salt the steak and leave it uncovered on the rack in the fridge overnight before cooking.
 
+### 6. Experiment with bread spreads
+- **What:** Branch out beyond (or layer with) the creamy horseradish sauce—consider roasted garlic aioli, garlic-herb compound butter, caramelized onion jam, chimichurri, or a whipped blue cheese/Gorgonzola spread.
+- **Why:** Different spreads shift the whole sandwich's personality while keeping the same ribeye-and-baguette foundation.
+
 ### Plan for next time
 - **Day before:** Dry-aged ribeye, salt (and pepper) only, uncovered on a rack in the fridge.
-- **Cook day:** Low oven to ~10–15 °F under target, then the hottest sear you can manage plus a butter baste. Same mayo-toasted baguette and horseradish cream.
+- **Cook day:** Low oven to ~10–15 °F under target, then the hottest sear you can manage finished with a garlic & thyme butter baste. Same mayo-toasted baguette, plus consider trying a new bread spread alongside or instead of the horseradish cream.
