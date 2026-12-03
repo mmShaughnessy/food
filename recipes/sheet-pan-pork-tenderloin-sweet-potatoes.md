@@ -1,12 +1,12 @@
 ---
 title: Sheet-Pan Honey-Mustard Pork Tenderloin with Sweet Potatoes & Green Beans
-status: untested
+status: maybe
 rating: null
 last_cooked: null
 meal_type: dinner
 cuisine: american
 protein: [pork]
-method: [sheet-pan, oven]
+method: [oven]
 time_mins: 35
 servings: 4
 kid_friendly: true
@@ -14,6 +14,7 @@ tags:
   - pork
   - sweet-potatoes
   - green-beans
+  - sheet-pan
   - healthy-weeknight
   - high-protein
 nutrition:

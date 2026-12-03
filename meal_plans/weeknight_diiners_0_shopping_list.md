@@ -1,9 +1,9 @@
 # Weekly Shopping List (Week of 2026-11-29)
 
 Combined list for **3 weeknight dinners** (excluding Turkey Enchilada Skillet):
-- [Air-Fryer Mild Baja Mahi-Mahi Fish Taco Bowls](../recipes/healthy_weeknight/air_fryer_mahi_mahi_taco_bowls.md)
-- [One-Pan Lean Beef & Zucchini "Cheeseburger" Pasta Skillet](../recipes/healthy_weeknight/lean_beef_zucchini_pasta_skillet.md)
-- [One-Pan Sweet & Mild Chicken Teriyaki Rice & Broccoli Skillet](../recipes/healthy_weeknight/chicken_teriyaki_rice_broccoli_skillet.md)
+- [Air-Fryer Mild Baja Mahi-Mahi Fish Taco Bowls](../recipes/air-fryer-mahi-mahi-taco-bowls.md)
+- [One-Pan Lean Beef & Zucchini "Cheeseburger" Pasta Skillet](../recipes/lean-beef-zucchini-pasta-skillet.md)
+- [One-Pan Sweet & Mild Chicken Teriyaki Rice & Broccoli Skillet](../recipes/chicken-teriyaki-rice-broccoli-skillet.md)
 
 ---
 

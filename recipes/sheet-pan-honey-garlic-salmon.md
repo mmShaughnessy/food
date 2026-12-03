@@ -1,12 +1,12 @@
 ---
 title: Sheet-Pan Honey-Garlic Salmon & Broccoli Bowls
-status: untested
+status: maybe
 rating: null
 last_cooked: null
 meal_type: dinner
 cuisine: asian
 protein: [fish]
-method: [sheet-pan, oven]
+method: [oven]
 time_mins: 30
 servings: 4
 kid_friendly: true
@@ -17,6 +17,7 @@ tags:
   - rice
   - edamame
   - bowls
+  - sheet-pan
   - healthy-weeknight
   - high-protein
 nutrition:

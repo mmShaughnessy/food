@@ -1,6 +1,6 @@
 # Recipe Frontmatter Guide
 
-Every recipe `.md` file in `recipes/` starts with a YAML frontmatter block above the `# Title` heading. This keeps recipes searchable, groupable by tags, and filterable by cook time, protein, kid-friendliness, and macros.
+Every recipe `.md` file lives directly in `recipes/` (flat, no subdirectories) using lowercase `kebab-case` filenames (e.g., `turkey-enchilada-skillet.md`), and starts with a YAML frontmatter block above the `# Title` heading. This keeps recipes searchable, groupable by tags, and filterable by cook time, protein, kid-friendliness, and macros.
 
 ---
 
@@ -42,7 +42,7 @@ nutrition:
 | Field | Type | Required | Allowable Values | Notes |
 | :--- | :--- | :---: | :--- | :--- |
 | `title` | string | Yes | Plain text matching the `# Heading` | Wrap in `"..."` if it starts with quotes or contains `: `. |
-| `status` | enum | Yes | `untested`, `keeper`, `tweak`, `retired` | `untested` = not cooked yet; `keeper` = would make again as-is; `tweak` = cooked, needs adjustments; `retired` = skip in future. |
+| `status` | enum | Yes | `maybe`, `untested`, `keeper`, `tweak`, `retired` | `maybe` = idea/draft to consider; `untested` = queued/not cooked yet; `keeper` = would make again as-is; `tweak` = cooked, needs adjustments; `retired` = skip in future. |
 | `rating` | integer \| `null` | No | `1`–`5` or `null` | Leave `null` until cooked. |
 | `last_cooked` | date \| `null` | No | `YYYY-MM-DD` or `null` | Unquoted ISO date (e.g., `2026-11-21`). |
 
@@ -53,7 +53,7 @@ nutrition:
 | `meal_type` | enum | Yes | `dinner`, `lunch`, `meal-prep`, `appetizer`, `dessert`, `breakfast`, `side` | Primary way you serve it. |
 | `cuisine` | enum | Yes | `american`, `italian`, `tex-mex`, `asian`, `mediterranean`, `indian`, `french`, `other` | Keep lowercase `kebab-case`. |
 | `protein` | list of enums | Yes | `chicken`, `turkey`, `beef`, `pork`, `sausage`, `fish`, `seafood`, `eggs`, `tofu`, `none` | Always a list (e.g., `[beef, pork]` or `[none]`). |
-| `method` | list of enums | Yes | `skillet`, `sheet-pan`, `air-fryer`, `oven`, `stovetop`, `grill`, `slow-cooker`, `instant-pot`, `no-cook` | List all primary cooking methods used (e.g., `[oven, skillet]`). |
+| `method` | list of enums | Yes | `skillet`, `air-fryer`, `oven`, `stovetop`, `grill`, `slow-cooker`, `instant-pot`, `no-cook` | List all primary appliances / heat sources used (e.g., `[oven, skillet]`). |
 | `time_mins` | integer | Yes | Whole number (minutes) | Total active + cook time, rounded to the nearest 5 min (exclude overnight brines/marinades). |
 | `servings` | integer | Yes | Whole number | Standardized **adult portions** (or individual units for sliders/cookies) used as the divisor for `nutrition`. |
 | `kid_friendly` | boolean | Yes | `true`, `false` | `true` if mild/approachable for a 2- and 4-year-old as written (or with heat kept on the side). |
@@ -63,10 +63,10 @@ nutrition:
 ## Tagging Rules (`tags`)
 
 - **Format:** Always lowercase `kebab-case` (e.g., `one-pan`, `sweet-potatoes`, `healthy-weeknight`), never spaces or underscores.
-- **Avoid duplicating `method`:** Put `skillet`, `air-fryer`, `sheet-pan` in `method`, not `tags`. (Repeating the main `protein` in `tags` is fine and handy for quick tag browsing.)
+- **Avoid duplicating `method`:** Put `skillet`, `air-fryer`, `oven` in `method`, not `tags`. (Repeating the main `protein` in `tags` is fine and handy for quick tag browsing.)
 - **Recommended tag buckets:**
   - **Key ingredients:** `chicken`, `beef`, `turkey`, `pork`, `sausage`, `fish`, `mahi-mahi`, `cod`, `salmon`, `rice`, `pasta`, `orzo`, `gnocchi`, `broccoli`, `zucchini`, `spinach`, `black-beans`, `sweet-potatoes`, `mushrooms`
-  - **Style / format:** `one-pan`, `bowls`, `soup`, `salad`, `sandwich`, `sliders`, `wings`, `meatballs`, `cookies`, `risotto`
+  - **Style / format:** `one-pan`, `sheet-pan`, `bowls`, `soup`, `salad`, `sandwich`, `sliders`, `wings`, `meatballs`, `cookies`, `risotto`
   - **Diet / planning:** `healthy-weeknight`, `high-protein` (≥35 g protein/serving), `low-carb`, `vegetarian`, `meal-prep`, `comfort`, `spicy`, `creamy`, `crowd-pleaser`, `slow-simmer`, `bar-food`, `dessert`
 
 ---

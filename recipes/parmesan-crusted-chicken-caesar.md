@@ -90,7 +90,7 @@ Ideas for a crisper crust and a fuller version of the dish.
 - **Limit:** If it browns in under a minute, the heat is too high. It goes from golden to burnt fast.
 
 ### 2. Make it a real chicken parm
-- **What:** After the cutlets cook, add a spoon of marinara (not over the edges) and low-moisture mozzarella, then air fry another 2–3 min until melted. The Marcella sauce from `noodles/spaghetti_meatballs_marcella.md` works here; start it about 45 min ahead.
+- **What:** After the cutlets cook, add a spoon of marinara (not over the edges) and low-moisture mozzarella, then air fry another 2–3 min until melted. The Marcella sauce from [spaghetti-meatballs-marcella.md](./spaghetti-meatballs-marcella.md) works here; start it about 45 min ahead.
 - **Why:** The classic version, with the same crisp air fryer crust.
 
 ### 3. Homemade Caesar

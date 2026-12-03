@@ -2,7 +2,7 @@
 
 ## Goal Description
 
-Select **3 new weeknight dinners** to pair with [turkey_enchilada_skillet.md](../healthy_weeknight/turkey_enchilada_skillet.md) (4 dinners total for the week):
+Select **3 new weeknight dinners** to pair with [turkey-enchilada-skillet.md](../recipes/turkey-enchilada-skillet.md) (4 dinners total for the week):
 - **Household:** 2 adults (maintaining / cutting weight — high protein, controlled calories, easy carb scaling) + 2-year-old & 4-year-old (mild base, bite-sized/approachable, minimal fuss).
 - **Cooking methods:** Large skillet (non-fish), oven/sheet pan, or air fryer — all ~25–35 min active/total weeknight cook time.
 - **Lineup target:** **1 Whole Foods white fish dinner** (oven or air fryer, no skillet) + **2 one-pan skillet dinners** (distinct proteins & flavor profiles from the Tex-Mex ground turkey skillet).
@@ -48,7 +48,7 @@ Select **3 new weeknight dinners** to pair with [turkey_enchilada_skillet.md](..
 
 To complement the **Tex-Mex Ground Turkey + Rice** enchilada skillet, these cover different proteins and flavor profiles using the same 12" deep skillet rhythm (~30–35 min):
 
-### Skillet Option 1: One-Pan Lemon Herb Chicken & Orzo Skillet *(already drafted in [lemon_herb_chicken_orzo_skillet.md](./lemon_herb_chicken_orzo_skillet.md))*
+### Skillet Option 1: One-Pan Lemon Herb Chicken & Orzo Skillet *(already drafted in [lemon-herb-chicken-orzo-skillet.md](../recipes/lemon-herb-chicken-orzo-skillet.md))*
 - **Protein & cuisine:** Boneless skinless chicken breast (1½ lb) · Mediterranean
 - **Method & time:** 12" deep skillet — **~35 min**
 - **Core components:** Bite-sized seared chicken breast, finely chopped baby spinach, diced zucchini, sweet peas, 1 cup dry orzo simmered in lemony chicken broth, finished with Parmesan + 2 tbsp Greek yogurt.

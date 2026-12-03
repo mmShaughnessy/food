@@ -92,7 +92,7 @@ Ideas for scaling this up for Thanksgiving football or pushing the gourmet angle
 
 ### 3. Sear-one-side hybrid ("Oklahoma Onion Smash meets White Castle")
 - **What:** Give the beef squares a 45-second hard sear on one side in a smoking-hot cast-iron pan first, then flip them seared-side-up onto the wet onion bed, perforate, top with buns, and cover to finish steaming.
-- **Why:** Bridges your [steak_sandwitch_brute_force.md](file:///Users/mms/dev/food/recipes/steak/steak_sandwitch_brute_force.md) crust obsession with the pillowy steamed White Castle texture.
+- **Why:** Bridges your [steakhouse-ribeye-sandwich.md](./steakhouse-ribeye-sandwich.md) crust obsession with the pillowy steamed White Castle texture.
 
 ### 4. Bone-marrow or French-onion broth base
 - **What:** Deglaze the fresh onions with a splash of dry sherry or white wine and reduce rich homemade beef stock (or a spoonful of roasted bone marrow) into the onion bed before laying down the patties.
