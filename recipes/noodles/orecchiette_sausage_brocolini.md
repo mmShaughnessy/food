@@ -1,3 +1,30 @@
+---
+title: Orecchiette with Sausage & Broccolini
+status: keeper
+rating: null
+last_cooked: 2026-11-06
+meal_type: dinner
+cuisine: italian
+protein: [sausage]
+method: [stovetop, skillet]
+time_mins: 40
+servings: 4
+kid_friendly: true
+tags:
+  - sausage
+  - pasta
+  - broccolini
+  - italian
+  - comfort
+nutrition:
+  calories: 955
+  protein_g: 40
+  carbs_g: 94
+  fat_g: 49
+  fiber_g: 7
+  notes: "Based on 4 servings; excludes optional toasted breadcrumbs and extra table cheese."
+---
+
 # Orecchiette with Sausage & Broccolini
 
 A Puglian classic, *orecchiette con cime di rapa e salsiccia*, made with broccolini instead of broccoli rabe. Browned sausage, garlic, anchovy and chilli bloomed in the sausage fat, then everything tossed with pasta water until glossy. Serves 4. About 40 minutes.

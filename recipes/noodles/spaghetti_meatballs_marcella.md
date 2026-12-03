@@ -1,3 +1,31 @@
+---
+title: Spaghetti & Small Meatballs in Marcella's Tomato Butter Sauce
+status: untested
+rating: null
+last_cooked: null
+meal_type: dinner
+cuisine: italian
+protein: [beef, pork]
+method: [oven, stovetop]
+time_mins: 75
+servings: 6
+kid_friendly: true
+tags:
+  - beef
+  - pork
+  - meatballs
+  - pasta
+  - comfort
+  - crowd-pleaser
+nutrition:
+  calories: 885
+  protein_g: 37
+  carbs_g: 72
+  fat_g: 50
+  fiber_g: 5
+  notes: "Based on 6 servings; excludes optional ricotta, burrata, and extra table Parmesan."
+---
+
 # Spaghetti & Small Meatballs in Marcella's Tomato Butter Sauce
 
 Marcella Hazan's famous three-ingredient sauce (tomatoes, butter, a halved onion), doubled so it can braise small pork-and-beef meatballs. The meatballs are roasted hard, then finished in the sauce so they soak it up and make it meatier. The butter emulsifies into the tomato, so it eats silky and almost creamy with no cream. Serves 4–6. About 1¼ hours, most of it hands-off simmering.

@@ -1,3 +1,30 @@
+---
+title: Pasta alla Norcina
+status: untested
+rating: null
+last_cooked: null
+meal_type: dinner
+cuisine: italian
+protein: [sausage]
+method: [stovetop, skillet]
+time_mins: 35
+servings: 4
+kid_friendly: true
+tags:
+  - sausage
+  - pasta
+  - creamy
+  - pecorino
+  - comfort
+nutrition:
+  calories: 1110
+  protein_g: 39
+  carbs_g: 93
+  fat_g: 66
+  fiber_g: 4
+  notes: "Based on 4 servings with heavy cream and Pecorino Romano; excludes optional truffle."
+---
+
 # Pasta alla Norcina
 
 An Umbrian classic from Norcia—the town famous for pork and black truffles. Browned fennel sausage, sweet onion, dry white wine, heavy cream, a whisper of nutmeg and plenty of Pecorino Romano tossed with rigatoni or mezze maniche. It's the rich, white cousin to creamy sausage gnocchi and orecchiette with sausage. Serves 4. About 35 minutes.

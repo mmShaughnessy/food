@@ -1,3 +1,32 @@
+---
+title: Blues Hog Chicken with Garlic Spinach and Roasted Peppers (Air Fryer)
+status: keeper
+rating: null
+last_cooked: null
+meal_type: meal-prep
+cuisine: american
+protein: [chicken]
+method: [air-fryer, oven, stovetop]
+time_mins: 35
+servings: 3
+kid_friendly: true
+tags:
+  - chicken
+  - spinach
+  - bell-peppers
+  - meal-prep
+  - healthy-weeknight
+  - high-protein
+  - low-carb
+nutrition:
+  calories: 395
+  protein_g: 54
+  carbs_g: 13
+  fat_g: 14
+  fiber_g: 4
+  notes: "Based on 3 meal-prep portions."
+---
+
 # Blues Hog Chicken with Garlic Spinach and Roasted Peppers (Air Fryer)
 
 A healthy meal-prep lunch: air-fried chicken breast with Blues Hog seasoning, garlic sautéed spinach and oven-roasted peppers. The chicken comes out by temperature, not time. Makes 3 portions.

@@ -1,3 +1,31 @@
+---
+title: Spicy Rigatoni alla Vodka
+status: keeper
+rating: null
+last_cooked: 2026-11-21
+meal_type: dinner
+cuisine: italian
+protein: [none]
+method: [stovetop, skillet]
+time_mins: 45
+servings: 4
+kid_friendly: false
+tags:
+  - pasta
+  - spicy
+  - creamy
+  - vodka-sauce
+  - vegetarian
+  - comfort
+nutrition:
+  calories: 955
+  protein_g: 25
+  carbs_g: 98
+  fat_g: 53
+  fiber_g: 6
+  notes: "Based on 4 servings; excludes optional burrata or crispy prosciutto."
+---
+
 # Spicy Rigatoni alla Vodka
 
 A rich, restaurant-style Carbone-inspired spicy vodka pasta. Slowly softened shallots and garlic, a whole tube of tomato paste caramelized until brick-red, Calabrian chillies for fruity heat, a splash of vodka to unlock the tomato aromatics, then heavy cream and Parmigiano-Reggiano emulsified with starchy pasta water. Serves 4. About 45 minutes.

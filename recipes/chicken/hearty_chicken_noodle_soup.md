@@ -1,3 +1,30 @@
+---
+title: Hearty Roux-Thickened Chicken Noodle Soup
+status: untested
+rating: null
+last_cooked: null
+meal_type: dinner
+cuisine: american
+protein: [chicken]
+method: [stovetop]
+time_mins: 60
+servings: 5
+kid_friendly: true
+tags:
+  - chicken
+  - soup
+  - noodles
+  - comfort
+  - high-protein
+nutrition:
+  calories: 535
+  protein_g: 36
+  carbs_g: 47
+  fat_g: 20
+  fiber_g: 3
+  notes: "Based on 5 hearty bowls with half chicken (skin/bones discarded) and Reames frozen egg noodles."
+---
+
 # Hearty Roux-Thickened Chicken Noodle Soup
 
 A heavy, dinner-worthy chicken noodle soup with a golden, velvety roux-thickened broth (no cream), big chunks of both juicy white and dark meat, and thick, smooth homestyle egg noodles. Using a half chicken (or bone-in thighs plus a split breast) gives you rich bone-and-fat flavor alongside classic chunky breast meat. Serves 4–6. About 1 hour.

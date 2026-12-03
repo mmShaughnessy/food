@@ -1,3 +1,31 @@
+---
+title: One-Pan Creamy Gnocchi with Sausage
+status: untested
+rating: null
+last_cooked: null
+meal_type: dinner
+cuisine: italian
+protein: [sausage]
+method: [skillet]
+time_mins: 30
+servings: 4
+kid_friendly: true
+tags:
+  - sausage
+  - gnocchi
+  - pasta
+  - creamy
+  - one-pan
+  - comfort
+nutrition:
+  calories: 820
+  protein_g: 27
+  carbs_g: 51
+  fat_g: 56
+  fiber_g: 3
+  notes: "Based on 4 servings with mild/hot pork Italian sausage; excludes extra table Parmesan."
+---
+
 # One-Pan Creamy Gnocchi with Sausage
 
 A weeknight one-skillet dinner adapted from Salt & Lavender. Browned sausage and onion, a splash of white wine, then tomatoes and cream. Shop-bought gnocchi goes in raw and cooks right in the sauce, and its starch thickens it. Serves 4. About 30 minutes.

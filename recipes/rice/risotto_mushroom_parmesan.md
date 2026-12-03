@@ -1,3 +1,30 @@
+---
+title: Mushroom & Parmesan (or Taleggio) Risotto
+status: untested
+rating: null
+last_cooked: null
+meal_type: dinner
+cuisine: italian
+protein: [none]
+method: [stovetop, skillet]
+time_mins: 45
+servings: 4
+kid_friendly: true
+tags:
+  - rice
+  - risotto
+  - mushrooms
+  - vegetarian
+  - comfort
+nutrition:
+  calories: 735
+  protein_g: 19
+  carbs_g: 70
+  fat_g: 41
+  fiber_g: 3
+  notes: "Based on 4 servings with Parmigiano-Reggiano (Taleggio adds ~90 kcal/serving); excludes optional toppings."
+---
+
 # Mushroom & Parmesan (or Taleggio) Risotto
 
 Deeply browned mixed mushrooms cooked separately so they stay crisp and savoury, folded into a classic white-wine risotto finished with cold butter and aged Parmigiano-Reggiano—or melted Taleggio for an ultra-lush, funky Saturday-night upgrade. Serves 4. About 45 minutes.

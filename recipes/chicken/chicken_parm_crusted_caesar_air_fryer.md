@@ -1,3 +1,29 @@
+---
+title: Parmesan Crusted Chicken Caesar (Air Fryer)
+status: tweak
+rating: null
+last_cooked: null
+meal_type: dinner
+cuisine: italian
+protein: [chicken]
+method: [air-fryer]
+time_mins: 35
+servings: 4
+kid_friendly: true
+tags:
+  - chicken
+  - salad
+  - caesar
+  - high-protein
+nutrition:
+  calories: 505
+  protein_g: 39
+  carbs_g: 20
+  fat_g: 28
+  fiber_g: 2
+  notes: "Based on 4 cutlets with romaine and ~1.5 tbsp bottled Caesar dressing per serving."
+---
+
 # Parmesan Crusted Chicken Caesar (Air Fryer)
 
 Chicken parm without the sauce: thin cutlets in a half-panko, half-Parm crust, air fried until golden, then sliced over Caesar salad. Closer to a chicken Milanese than a true parm. Makes 4 cutlets from 2 breasts.

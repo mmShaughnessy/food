@@ -1,3 +1,30 @@
+---
+title: Gourmet White Castle Sliders (Onion-Steamed)
+status: untested
+rating: null
+last_cooked: null
+meal_type: appetizer
+cuisine: american
+protein: [beef]
+method: [skillet]
+time_mins: 30
+servings: 12
+kid_friendly: true
+tags:
+  - beef
+  - sliders
+  - bar-food
+  - crowd-pleaser
+  - comfort
+nutrition:
+  calories: 275
+  protein_g: 13
+  carbs_g: 20
+  fat_g: 15
+  fiber_g: 2
+  notes: "Per single slider (12 total); excludes optional mayo-mustard slider sauce."
+---
+
 # Gourmet White Castle Sliders (Onion-Steamed)
 
 An elevated take on the classic White Castle "belly bomber": ultra-thin squares of high-fat ground chuck rolled between parchment, perforated with five steam holes, and cooked directly over a bed of sweet, beef-broth-hydrated onions without flipping. The buns sit right on top of the meat to steam in the onion-and-beef vapour. Makes 12 sliders (1 pack of rolls). About 30 minutes.

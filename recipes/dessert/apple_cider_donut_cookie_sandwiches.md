@@ -1,3 +1,31 @@
+---
+title: Apple Cider Donut Cookie Sandwiches (with Salted Caramel)
+status: untested
+rating: null
+last_cooked: null
+meal_type: dessert
+cuisine: american
+protein: [none]
+method: [oven, stovetop]
+time_mins: 90
+servings: 11
+kid_friendly: true
+tags:
+  - dessert
+  - cookies
+  - apple-cider
+  - caramel
+  - baking
+  - fall
+nutrition:
+  calories: 565
+  protein_g: 4
+  carbs_g: 86
+  fat_g: 23
+  fiber_g: 1
+  notes: "Per assembled cookie sandwich (11 sandwiches total) including buttercream and caramel core."
+---
+
 # Apple Cider Donut Cookie Sandwiches (with Salted Caramel)
 
 All the cozy, spiced flavour of a fresh-from-the-orchard apple cider cake donut transformed into a chewy, cinnamon-sugar-crusted cookie sandwich. The secret is reducing fresh orchard apple cider down to a concentrated, syrupy glaze so you pack intense tangy apple flavour into the dough without making it cakey or wet, then sandwiching two cookies around a ring of salted caramel buttercream with a gooey salted caramel core. Makes ~10–12 cookie sandwiches (20–24 individual cookies). About 1½ hours (including cider reduction and dough chill).

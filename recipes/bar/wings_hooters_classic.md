@@ -1,3 +1,30 @@
+---
+title: Hooters Classic Wings (Air Fryer)
+status: keeper
+rating: null
+last_cooked: null
+meal_type: appetizer
+cuisine: american
+protein: [chicken]
+method: [air-fryer]
+time_mins: 40
+servings: 4
+kid_friendly: false
+tags:
+  - chicken
+  - wings
+  - spicy
+  - bar-food
+  - crowd-pleaser
+nutrition:
+  calories: 520
+  protein_g: 24
+  carbs_g: 8
+  fat_g: 44
+  fiber_g: 0
+  notes: "Based on 4 servings (~½ lb raw wings each) with full butter buffalo sauce; excludes blue cheese dressing."
+---
+
 # Hooters Classic Wings (Air Fryer)
 
 These are Hooters classic wings: hand-breaded, air fried, tossed in buffalo sauce.

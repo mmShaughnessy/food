@@ -1,3 +1,32 @@
+---
+title: One-Pan Turkey Enchilada Skillet
+status: untested
+rating: null
+last_cooked: null
+meal_type: dinner
+cuisine: tex-mex
+protein: [turkey]
+method: [skillet]
+time_mins: 35
+servings: 5
+kid_friendly: true
+tags:
+  - turkey
+  - rice
+  - black-beans
+  - corn
+  - one-pan
+  - healthy-weeknight
+  - high-protein
+nutrition:
+  calories: 520
+  protein_g: 31
+  carbs_g: 60
+  fat_g: 16
+  fiber_g: 7
+  notes: "Based on 5 servings; excludes optional avocado, Greek yogurt, and chips."
+---
+
 # One-Pan Turkey Enchilada Skillet
 
 A lighter, crowd-pleasing take on enchiladas without the calorie-heavy stack of tortillas. Lean ground turkey, bell peppers, black beans, corn and rice all cook together in one pan with red enchilada sauce and fire-roasted tomatoes, then finish under a layer of melted cheese and fresh toppings. Serves 4–6. About 35 minutes.

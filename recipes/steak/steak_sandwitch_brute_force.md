@@ -1,3 +1,30 @@
+---
+title: Steakhouse Steak Sandwich (Reverse-Seared Ribeye)
+status: keeper
+rating: null
+last_cooked: null
+meal_type: lunch
+cuisine: american
+protein: [beef]
+method: [oven, skillet]
+time_mins: 60
+servings: 2
+kid_friendly: false
+tags:
+  - beef
+  - steak
+  - sandwich
+  - reverse-sear
+  - high-protein
+nutrition:
+  calories: 1240
+  protein_g: 60
+  carbs_g: 74
+  fat_g: 77
+  fiber_g: 3
+  notes: "Based on 2 halves using a ~16 oz ribeye, full baguette with mayo, and horseradish sour cream sauce."
+---
+
 # Steakhouse Steak Sandwich (Reverse-Seared Ribeye)
 
 This is a steakhouse-lunch steak sandwich, not a cheesesteak: a thick, reverse-seared boneless ribeye, edge-to-edge medium-rare, sliced against the grain onto a mayo-toasted baguette with creamy horseradish sauce. Serves 2.

@@ -1,3 +1,31 @@
+---
+title: Pappardelle Bolognese
+status: keeper
+rating: null
+last_cooked: null
+meal_type: dinner
+cuisine: italian
+protein: [beef, pork]
+method: [stovetop]
+time_mins: 225
+servings: 6
+kid_friendly: true
+tags:
+  - beef
+  - pork
+  - pasta
+  - bolognese
+  - slow-simmer
+  - comfort
+nutrition:
+  calories: 935
+  protein_g: 41
+  carbs_g: 73
+  fat_g: 52
+  fiber_g: 5
+  notes: "Based on 6 servings including cream finish, butter knob, and Parmesan."
+---
+
 # Pappardelle Bolognese
 
 This is a classic Bologna-style ragù: pancetta and soffritto, beef and pork, white wine and milk, a long, slow simmer, then a splash of cream at the end. Serve on pappardelle (or tagliatelle). Serves 6.
