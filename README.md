@@ -2,7 +2,7 @@
 
 # Food & Recipes
 
-**21 recipes** indexed from `recipes/*.md` — browse by ingredient, protein, or method in [TAGS.md](TAGS.md).
+**24 recipes** indexed from `recipes/*.md` — browse by ingredient, protein, or method in [TAGS.md](TAGS.md).
 
 - **Tag & Filter Index:** [TAGS.md](TAGS.md)
 - **Frontmatter Schema:** [docs/FRONTMATTER_GUIDE.md](docs/FRONTMATTER_GUIDE.md)
@@ -14,12 +14,15 @@
 | Recipe | Status | Protein | Method | Time | Kid | Cal | P (g) |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
 | [Blues Hog Chicken with Garlic Spinach and Roasted Peppers (Air Fryer)](recipes/blues-hog-chicken-spinach-peppers.md) | `keeper` | chicken | air-fryer, oven, stovetop | 35m | Yes | 395 | 54 |
+| [Air-Fryer Garlic-Herb Pork Tenderloin Medallions & Roasted Veggies](recipes/air-fryer-garlic-herb-pork-tenderloin-medallions.md) | `untested` | pork | air-fryer, oven | 25m | Yes | 430 | 42 |
+| [One-Pan Light Beef & Mushroom Stroganoff (Greek Yogurt Sauce)](recipes/light-beef-mushroom-stroganoff-skillet.md) | `untested` | beef | skillet | 30m | Yes | 475 | 42 |
+| [Air-Fryer Greek Chicken Meatball & Tzatziki Bowls](recipes/air-fryer-greek-chicken-meatball-bowls.md) | `untested` | chicken | air-fryer | 30m | Yes | 485 | 44 |
 | [Air-Fryer Mild Baja Mahi-Mahi Fish Taco Bowls](recipes/air-fryer-mahi-mahi-taco-bowls.md) | `untested` | fish | air-fryer | 25m | Yes | 500 | 43 |
 | [One-Pan Turkey Enchilada Skillet](recipes/turkey-enchilada-skillet.md) | `untested` | turkey | skillet | 35m | Yes | 520 | 31 |
 | [One-Pan Sweet & Mild Chicken Teriyaki Rice & Broccoli Skillet](recipes/chicken-teriyaki-rice-broccoli-skillet.md) | `untested` | chicken | skillet | 35m | Yes | 535 | 49 |
 | [One-Pan Lean Beef & Zucchini "Cheeseburger" Pasta Skillet](recipes/lean-beef-zucchini-pasta-skillet.md) | `untested` | beef | skillet | 35m | Yes | 580 | 44 |
 
-## All Recipes (18)
+## All Recipes (21)
 
 | Recipe | Status | Protein | Method | Time | Kid | Cal | P (g) |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -30,6 +33,8 @@
 | [Spicy Rigatoni alla Vodka](recipes/spicy-rigatoni-alla-vodka.md) | `keeper` | none | stovetop, skillet | 45m | No | 955 | 25 |
 | [Steakhouse Steak Sandwich (Reverse-Seared Ribeye)](recipes/steakhouse-ribeye-sandwich.md) | `keeper` | beef | oven, skillet | 60m | No | 1240 | 60 |
 | [Parmesan Crusted Chicken Caesar (Air Fryer)](recipes/parmesan-crusted-chicken-caesar.md) | `tweak` | chicken | air-fryer | 35m | Yes | 505 | 39 |
+| [Air-Fryer Garlic-Herb Pork Tenderloin Medallions & Roasted Veggies](recipes/air-fryer-garlic-herb-pork-tenderloin-medallions.md) | `untested` | pork | air-fryer, oven | 25m | Yes | 430 | 42 |
+| [Air-Fryer Greek Chicken Meatball & Tzatziki Bowls](recipes/air-fryer-greek-chicken-meatball-bowls.md) | `untested` | chicken | air-fryer | 30m | Yes | 485 | 44 |
 | [Air-Fryer Mild Baja Mahi-Mahi Fish Taco Bowls](recipes/air-fryer-mahi-mahi-taco-bowls.md) | `untested` | fish | air-fryer | 25m | Yes | 500 | 43 |
 | [Apple Cider Donut Cookie Sandwiches (with Salted Caramel)](recipes/apple-cider-donut-cookie-sandwiches.md) | `untested` | none | oven, stovetop | 90m | Yes | 565 | 4 |
 | [Gourmet White Castle Sliders (Onion-Steamed)](recipes/white-castle-sliders.md) | `untested` | beef | skillet | 30m | Yes | 275 | 13 |
@@ -37,6 +42,7 @@
 | [Mushroom & Parmesan (or Taleggio) Risotto](recipes/mushroom-parmesan-risotto.md) | `untested` | none | stovetop, skillet | 45m | Yes | 735 | 19 |
 | [One-Pan Creamy Gnocchi with Sausage](recipes/creamy-sausage-gnocchi.md) | `untested` | sausage | skillet | 30m | Yes | 820 | 27 |
 | [One-Pan Lean Beef & Zucchini "Cheeseburger" Pasta Skillet](recipes/lean-beef-zucchini-pasta-skillet.md) | `untested` | beef | skillet | 35m | Yes | 580 | 44 |
+| [One-Pan Light Beef & Mushroom Stroganoff (Greek Yogurt Sauce)](recipes/light-beef-mushroom-stroganoff-skillet.md) | `untested` | beef | skillet | 30m | Yes | 475 | 42 |
 | [One-Pan Sweet & Mild Chicken Teriyaki Rice & Broccoli Skillet](recipes/chicken-teriyaki-rice-broccoli-skillet.md) | `untested` | chicken | skillet | 35m | Yes | 535 | 49 |
 | [One-Pan Turkey Enchilada Skillet](recipes/turkey-enchilada-skillet.md) | `untested` | turkey | skillet | 35m | Yes | 520 | 31 |
 | [Pasta alla Norcina](recipes/pasta-alla-norcina.md) | `untested` | sausage | stovetop, skillet | 35m | Yes | 1110 | 39 |

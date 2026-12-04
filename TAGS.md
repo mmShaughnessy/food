@@ -6,16 +6,18 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 ## By Cuisine
 
-[`american`](#cuisine-american) (8) · [`asian`](#cuisine-asian) (2) · [`italian`](#cuisine-italian) (8) · [`mediterranean`](#cuisine-mediterranean) (1) · [`tex-mex`](#cuisine-tex-mex) (2)
+[`american`](#cuisine-american) (10) · [`asian`](#cuisine-asian) (2) · [`italian`](#cuisine-italian) (8) · [`mediterranean`](#cuisine-mediterranean) (2) · [`tex-mex`](#cuisine-tex-mex) (2)
 
 ### cuisine: american
 
+- [Air-Fryer Garlic-Herb Pork Tenderloin Medallions & Roasted Veggies](recipes/air-fryer-garlic-herb-pork-tenderloin-medallions.md) — `untested` · 25 min · 430 kcal · 42g P · kid-friendly
 - [Apple Cider Donut Cookie Sandwiches (with Salted Caramel)](recipes/apple-cider-donut-cookie-sandwiches.md) — `untested` · 90 min · 565 kcal · 4g P · kid-friendly
 - [Blues Hog Chicken with Garlic Spinach and Roasted Peppers (Air Fryer)](recipes/blues-hog-chicken-spinach-peppers.md) — `keeper` · 35 min · 395 kcal · 54g P · kid-friendly
 - [Gourmet White Castle Sliders (Onion-Steamed)](recipes/white-castle-sliders.md) — `untested` · 30 min · 275 kcal · 13g P · kid-friendly
 - [Hearty Roux-Thickened Chicken Noodle Soup](recipes/hearty-chicken-noodle-soup.md) — `untested` · 60 min · 535 kcal · 36g P · kid-friendly
 - [Hooters Classic Wings (Air Fryer)](recipes/hooters-classic-wings.md) — `keeper` · 40 min · 520 kcal · 24g P
 - [One-Pan Lean Beef & Zucchini "Cheeseburger" Pasta Skillet](recipes/lean-beef-zucchini-pasta-skillet.md) — `untested` · 35 min · 580 kcal · 44g P · kid-friendly
+- [One-Pan Light Beef & Mushroom Stroganoff (Greek Yogurt Sauce)](recipes/light-beef-mushroom-stroganoff-skillet.md) — `untested` · 30 min · 475 kcal · 42g P · kid-friendly
 - [Sheet-Pan Honey-Mustard Pork Tenderloin with Sweet Potatoes & Green Beans](recipes/sheet-pan-pork-tenderloin-sweet-potatoes.md) — `maybe` · 35 min · 535 kcal · 52g P · kid-friendly
 - [Steakhouse Steak Sandwich (Reverse-Seared Ribeye)](recipes/steakhouse-ribeye-sandwich.md) — `keeper` · 60 min · 1240 kcal · 60g P
 
@@ -37,6 +39,7 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 ### cuisine: mediterranean
 
+- [Air-Fryer Greek Chicken Meatball & Tzatziki Bowls](recipes/air-fryer-greek-chicken-meatball-bowls.md) — `untested` · 30 min · 485 kcal · 44g P · kid-friendly
 - [One-Pan Lemon Herb Chicken & Orzo Skillet](recipes/lemon-herb-chicken-orzo-skillet.md) — `maybe` · 35 min · 485 kcal · 51g P · kid-friendly
 
 ### cuisine: tex-mex
@@ -50,7 +53,7 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 ## By Status
 
-[`keeper`](#status-keeper) (6) · [`tweak`](#status-tweak) (1) · [`untested`](#status-untested) (11) · [`maybe`](#status-maybe) (3)
+[`keeper`](#status-keeper) (6) · [`tweak`](#status-tweak) (1) · [`untested`](#status-untested) (14) · [`maybe`](#status-maybe) (3)
 
 ### status: keeper
 
@@ -67,6 +70,8 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 ### status: untested
 
+- [Air-Fryer Garlic-Herb Pork Tenderloin Medallions & Roasted Veggies](recipes/air-fryer-garlic-herb-pork-tenderloin-medallions.md) — 25 min · 430 kcal · 42g P · kid-friendly
+- [Air-Fryer Greek Chicken Meatball & Tzatziki Bowls](recipes/air-fryer-greek-chicken-meatball-bowls.md) — 30 min · 485 kcal · 44g P · kid-friendly
 - [Air-Fryer Mild Baja Mahi-Mahi Fish Taco Bowls](recipes/air-fryer-mahi-mahi-taco-bowls.md) — 25 min · 500 kcal · 43g P · kid-friendly
 - [Apple Cider Donut Cookie Sandwiches (with Salted Caramel)](recipes/apple-cider-donut-cookie-sandwiches.md) — 90 min · 565 kcal · 4g P · kid-friendly
 - [Gourmet White Castle Sliders (Onion-Steamed)](recipes/white-castle-sliders.md) — 30 min · 275 kcal · 13g P · kid-friendly
@@ -74,6 +79,7 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 - [Mushroom & Parmesan (or Taleggio) Risotto](recipes/mushroom-parmesan-risotto.md) — 45 min · 735 kcal · 19g P · kid-friendly
 - [One-Pan Creamy Gnocchi with Sausage](recipes/creamy-sausage-gnocchi.md) — 30 min · 820 kcal · 27g P · kid-friendly
 - [One-Pan Lean Beef & Zucchini "Cheeseburger" Pasta Skillet](recipes/lean-beef-zucchini-pasta-skillet.md) — 35 min · 580 kcal · 44g P · kid-friendly
+- [One-Pan Light Beef & Mushroom Stroganoff (Greek Yogurt Sauce)](recipes/light-beef-mushroom-stroganoff-skillet.md) — 30 min · 475 kcal · 42g P · kid-friendly
 - [One-Pan Sweet & Mild Chicken Teriyaki Rice & Broccoli Skillet](recipes/chicken-teriyaki-rice-broccoli-skillet.md) — 35 min · 535 kcal · 49g P · kid-friendly
 - [One-Pan Turkey Enchilada Skillet](recipes/turkey-enchilada-skillet.md) — 35 min · 520 kcal · 31g P · kid-friendly
 - [Pasta alla Norcina](recipes/pasta-alla-norcina.md) — 35 min · 1110 kcal · 39g P · kid-friendly
@@ -91,18 +97,20 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 ## By Protein
 
-[`beef`](#protein-beef) (5) · [`chicken`](#protein-chicken) (6) · [`fish`](#protein-fish) (2) · [`none`](#protein-none) (3) · [`pork`](#protein-pork) (3) · [`sausage`](#protein-sausage) (3) · [`turkey`](#protein-turkey) (1)
+[`beef`](#protein-beef) (6) · [`chicken`](#protein-chicken) (7) · [`fish`](#protein-fish) (2) · [`none`](#protein-none) (3) · [`pork`](#protein-pork) (4) · [`sausage`](#protein-sausage) (3) · [`turkey`](#protein-turkey) (1)
 
 ### protein: beef
 
 - [Gourmet White Castle Sliders (Onion-Steamed)](recipes/white-castle-sliders.md) — `untested` · 30 min · 275 kcal · 13g P · kid-friendly
 - [One-Pan Lean Beef & Zucchini "Cheeseburger" Pasta Skillet](recipes/lean-beef-zucchini-pasta-skillet.md) — `untested` · 35 min · 580 kcal · 44g P · kid-friendly
+- [One-Pan Light Beef & Mushroom Stroganoff (Greek Yogurt Sauce)](recipes/light-beef-mushroom-stroganoff-skillet.md) — `untested` · 30 min · 475 kcal · 42g P · kid-friendly
 - [Pappardelle Bolognese](recipes/pappardelle-bolognese.md) — `keeper` · 225 min · 935 kcal · 41g P · kid-friendly
 - [Spaghetti & Small Meatballs in Marcella's Tomato Butter Sauce](recipes/spaghetti-meatballs-marcella.md) — `untested` · 75 min · 885 kcal · 37g P · kid-friendly
 - [Steakhouse Steak Sandwich (Reverse-Seared Ribeye)](recipes/steakhouse-ribeye-sandwich.md) — `keeper` · 60 min · 1240 kcal · 60g P
 
 ### protein: chicken
 
+- [Air-Fryer Greek Chicken Meatball & Tzatziki Bowls](recipes/air-fryer-greek-chicken-meatball-bowls.md) — `untested` · 30 min · 485 kcal · 44g P · kid-friendly
 - [Blues Hog Chicken with Garlic Spinach and Roasted Peppers (Air Fryer)](recipes/blues-hog-chicken-spinach-peppers.md) — `keeper` · 35 min · 395 kcal · 54g P · kid-friendly
 - [Hearty Roux-Thickened Chicken Noodle Soup](recipes/hearty-chicken-noodle-soup.md) — `untested` · 60 min · 535 kcal · 36g P · kid-friendly
 - [Hooters Classic Wings (Air Fryer)](recipes/hooters-classic-wings.md) — `keeper` · 40 min · 520 kcal · 24g P
@@ -123,6 +131,7 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 ### protein: pork
 
+- [Air-Fryer Garlic-Herb Pork Tenderloin Medallions & Roasted Veggies](recipes/air-fryer-garlic-herb-pork-tenderloin-medallions.md) — `untested` · 25 min · 430 kcal · 42g P · kid-friendly
 - [Pappardelle Bolognese](recipes/pappardelle-bolognese.md) — `keeper` · 225 min · 935 kcal · 41g P · kid-friendly
 - [Sheet-Pan Honey-Mustard Pork Tenderloin with Sweet Potatoes & Green Beans](recipes/sheet-pan-pork-tenderloin-sweet-potatoes.md) — `maybe` · 35 min · 535 kcal · 52g P · kid-friendly
 - [Spaghetti & Small Meatballs in Marcella's Tomato Butter Sauce](recipes/spaghetti-meatballs-marcella.md) — `untested` · 75 min · 885 kcal · 37g P · kid-friendly
@@ -143,10 +152,12 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 ## By Method
 
-[`air-fryer`](#method-air-fryer) (4) · [`oven`](#method-oven) (6) · [`skillet`](#method-skillet) (11) · [`stovetop`](#method-stovetop) (9)
+[`air-fryer`](#method-air-fryer) (6) · [`oven`](#method-oven) (7) · [`skillet`](#method-skillet) (12) · [`stovetop`](#method-stovetop) (9)
 
 ### method: air-fryer
 
+- [Air-Fryer Garlic-Herb Pork Tenderloin Medallions & Roasted Veggies](recipes/air-fryer-garlic-herb-pork-tenderloin-medallions.md) — `untested` · 25 min · 430 kcal · 42g P · kid-friendly
+- [Air-Fryer Greek Chicken Meatball & Tzatziki Bowls](recipes/air-fryer-greek-chicken-meatball-bowls.md) — `untested` · 30 min · 485 kcal · 44g P · kid-friendly
 - [Air-Fryer Mild Baja Mahi-Mahi Fish Taco Bowls](recipes/air-fryer-mahi-mahi-taco-bowls.md) — `untested` · 25 min · 500 kcal · 43g P · kid-friendly
 - [Blues Hog Chicken with Garlic Spinach and Roasted Peppers (Air Fryer)](recipes/blues-hog-chicken-spinach-peppers.md) — `keeper` · 35 min · 395 kcal · 54g P · kid-friendly
 - [Hooters Classic Wings (Air Fryer)](recipes/hooters-classic-wings.md) — `keeper` · 40 min · 520 kcal · 24g P
@@ -154,6 +165,7 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 ### method: oven
 
+- [Air-Fryer Garlic-Herb Pork Tenderloin Medallions & Roasted Veggies](recipes/air-fryer-garlic-herb-pork-tenderloin-medallions.md) — `untested` · 25 min · 430 kcal · 42g P · kid-friendly
 - [Apple Cider Donut Cookie Sandwiches (with Salted Caramel)](recipes/apple-cider-donut-cookie-sandwiches.md) — `untested` · 90 min · 565 kcal · 4g P · kid-friendly
 - [Blues Hog Chicken with Garlic Spinach and Roasted Peppers (Air Fryer)](recipes/blues-hog-chicken-spinach-peppers.md) — `keeper` · 35 min · 395 kcal · 54g P · kid-friendly
 - [Sheet-Pan Honey-Garlic Salmon & Broccoli Bowls](recipes/sheet-pan-honey-garlic-salmon.md) — `maybe` · 30 min · 695 kcal · 51g P · kid-friendly
@@ -168,6 +180,7 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 - [One-Pan Creamy Gnocchi with Sausage](recipes/creamy-sausage-gnocchi.md) — `untested` · 30 min · 820 kcal · 27g P · kid-friendly
 - [One-Pan Lean Beef & Zucchini "Cheeseburger" Pasta Skillet](recipes/lean-beef-zucchini-pasta-skillet.md) — `untested` · 35 min · 580 kcal · 44g P · kid-friendly
 - [One-Pan Lemon Herb Chicken & Orzo Skillet](recipes/lemon-herb-chicken-orzo-skillet.md) — `maybe` · 35 min · 485 kcal · 51g P · kid-friendly
+- [One-Pan Light Beef & Mushroom Stroganoff (Greek Yogurt Sauce)](recipes/light-beef-mushroom-stroganoff-skillet.md) — `untested` · 30 min · 475 kcal · 42g P · kid-friendly
 - [One-Pan Sweet & Mild Chicken Teriyaki Rice & Broccoli Skillet](recipes/chicken-teriyaki-rice-broccoli-skillet.md) — `untested` · 35 min · 535 kcal · 49g P · kid-friendly
 - [One-Pan Turkey Enchilada Skillet](recipes/turkey-enchilada-skillet.md) — `untested` · 35 min · 520 kcal · 31g P · kid-friendly
 - [Orecchiette with Sausage & Broccolini](recipes/orecchiette-sausage-broccolini.md) — `keeper` · 40 min · 955 kcal · 40g P · kid-friendly
@@ -193,7 +206,7 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 ## By Tag
 
-[`apple-cider`](#apple-cider) (1) · [`baking`](#baking) (1) · [`bar-food`](#bar-food) (2) · [`beef`](#beef) (5) · [`bell-peppers`](#bell-peppers) (1) · [`black-beans`](#black-beans) (1) · [`bolognese`](#bolognese) (1) · [`bowls`](#bowls) (2) · [`broccoli`](#broccoli) (2) · [`broccolini`](#broccolini) (1) · [`caesar`](#caesar) (1) · [`caramel`](#caramel) (1) · [`chicken`](#chicken) (6) · [`cod`](#cod) (1) · [`comfort`](#comfort) (9) · [`cookies`](#cookies) (1) · [`corn`](#corn) (1) · [`creamy`](#creamy) (3) · [`crowd-pleaser`](#crowd-pleaser) (3) · [`dessert`](#dessert) (1) · [`edamame`](#edamame) (2) · [`fall`](#fall) (1) · [`fish`](#fish) (2) · [`gnocchi`](#gnocchi) (1) · [`green-beans`](#green-beans) (1) · [`healthy-weeknight`](#healthy-weeknight) (8) · [`high-protein`](#high-protein) (11) · [`italian`](#italian) (1) · [`low-carb`](#low-carb) (1) · [`mahi-mahi`](#mahi-mahi) (1) · [`meal-prep`](#meal-prep) (1) · [`meatballs`](#meatballs) (1) · [`mushrooms`](#mushrooms) (1) · [`noodles`](#noodles) (1) · [`one-pan`](#one-pan) (5) · [`orzo`](#orzo) (1) · [`pasta`](#pasta) (8) · [`pecorino`](#pecorino) (1) · [`pork`](#pork) (3) · [`reverse-sear`](#reverse-sear) (1) · [`rice`](#rice) (5) · [`risotto`](#risotto) (1) · [`salad`](#salad) (1) · [`salmon`](#salmon) (1) · [`sandwich`](#sandwich) (1) · [`sausage`](#sausage) (3) · [`sheet-pan`](#sheet-pan) (2) · [`sliders`](#sliders) (1) · [`slow-simmer`](#slow-simmer) (1) · [`soup`](#soup) (1) · [`spicy`](#spicy) (2) · [`spinach`](#spinach) (2) · [`steak`](#steak) (1) · [`sweet-potatoes`](#sweet-potatoes) (1) · [`turkey`](#turkey) (1) · [`vegetarian`](#vegetarian) (2) · [`vodka-sauce`](#vodka-sauce) (1) · [`wings`](#wings) (1) · [`zucchini`](#zucchini) (2)
+[`apple-cider`](#apple-cider) (1) · [`baking`](#baking) (1) · [`bar-food`](#bar-food) (2) · [`beef`](#beef) (6) · [`bell-peppers`](#bell-peppers) (1) · [`black-beans`](#black-beans) (1) · [`bolognese`](#bolognese) (1) · [`bowls`](#bowls) (3) · [`broccoli`](#broccoli) (2) · [`broccolini`](#broccolini) (1) · [`caesar`](#caesar) (1) · [`caramel`](#caramel) (1) · [`chicken`](#chicken) (7) · [`cod`](#cod) (1) · [`comfort`](#comfort) (10) · [`cookies`](#cookies) (1) · [`corn`](#corn) (1) · [`creamy`](#creamy) (4) · [`crowd-pleaser`](#crowd-pleaser) (3) · [`dessert`](#dessert) (1) · [`edamame`](#edamame) (2) · [`fall`](#fall) (1) · [`fish`](#fish) (2) · [`gnocchi`](#gnocchi) (1) · [`green-beans`](#green-beans) (2) · [`healthy-weeknight`](#healthy-weeknight) (11) · [`high-protein`](#high-protein) (14) · [`italian`](#italian) (1) · [`low-carb`](#low-carb) (1) · [`mahi-mahi`](#mahi-mahi) (1) · [`meal-prep`](#meal-prep) (1) · [`meatballs`](#meatballs) (2) · [`mushrooms`](#mushrooms) (2) · [`noodles`](#noodles) (2) · [`one-pan`](#one-pan) (6) · [`orzo`](#orzo) (1) · [`pasta`](#pasta) (9) · [`pecorino`](#pecorino) (1) · [`pork`](#pork) (4) · [`reverse-sear`](#reverse-sear) (1) · [`rice`](#rice) (6) · [`risotto`](#risotto) (1) · [`salad`](#salad) (1) · [`salmon`](#salmon) (1) · [`sandwich`](#sandwich) (1) · [`sausage`](#sausage) (3) · [`sheet-pan`](#sheet-pan) (2) · [`sliders`](#sliders) (1) · [`slow-simmer`](#slow-simmer) (1) · [`soup`](#soup) (1) · [`spicy`](#spicy) (2) · [`spinach`](#spinach) (2) · [`steak`](#steak) (1) · [`sweet-potatoes`](#sweet-potatoes) (1) · [`turkey`](#turkey) (1) · [`vegetarian`](#vegetarian) (2) · [`vodka-sauce`](#vodka-sauce) (1) · [`wings`](#wings) (1) · [`zucchini`](#zucchini) (3)
 
 ### apple-cider
 
@@ -212,6 +225,7 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 - [Gourmet White Castle Sliders (Onion-Steamed)](recipes/white-castle-sliders.md) — `untested` · 30 min · 275 kcal · 13g P · kid-friendly
 - [One-Pan Lean Beef & Zucchini "Cheeseburger" Pasta Skillet](recipes/lean-beef-zucchini-pasta-skillet.md) — `untested` · 35 min · 580 kcal · 44g P · kid-friendly
+- [One-Pan Light Beef & Mushroom Stroganoff (Greek Yogurt Sauce)](recipes/light-beef-mushroom-stroganoff-skillet.md) — `untested` · 30 min · 475 kcal · 42g P · kid-friendly
 - [Pappardelle Bolognese](recipes/pappardelle-bolognese.md) — `keeper` · 225 min · 935 kcal · 41g P · kid-friendly
 - [Spaghetti & Small Meatballs in Marcella's Tomato Butter Sauce](recipes/spaghetti-meatballs-marcella.md) — `untested` · 75 min · 885 kcal · 37g P · kid-friendly
 - [Steakhouse Steak Sandwich (Reverse-Seared Ribeye)](recipes/steakhouse-ribeye-sandwich.md) — `keeper` · 60 min · 1240 kcal · 60g P
@@ -230,6 +244,7 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 ### bowls
 
+- [Air-Fryer Greek Chicken Meatball & Tzatziki Bowls](recipes/air-fryer-greek-chicken-meatball-bowls.md) — `untested` · 30 min · 485 kcal · 44g P · kid-friendly
 - [Air-Fryer Mild Baja Mahi-Mahi Fish Taco Bowls](recipes/air-fryer-mahi-mahi-taco-bowls.md) — `untested` · 25 min · 500 kcal · 43g P · kid-friendly
 - [Sheet-Pan Honey-Garlic Salmon & Broccoli Bowls](recipes/sheet-pan-honey-garlic-salmon.md) — `maybe` · 30 min · 695 kcal · 51g P · kid-friendly
 
@@ -252,6 +267,7 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 ### chicken
 
+- [Air-Fryer Greek Chicken Meatball & Tzatziki Bowls](recipes/air-fryer-greek-chicken-meatball-bowls.md) — `untested` · 30 min · 485 kcal · 44g P · kid-friendly
 - [Blues Hog Chicken with Garlic Spinach and Roasted Peppers (Air Fryer)](recipes/blues-hog-chicken-spinach-peppers.md) — `keeper` · 35 min · 395 kcal · 54g P · kid-friendly
 - [Hearty Roux-Thickened Chicken Noodle Soup](recipes/hearty-chicken-noodle-soup.md) — `untested` · 60 min · 535 kcal · 36g P · kid-friendly
 - [Hooters Classic Wings (Air Fryer)](recipes/hooters-classic-wings.md) — `keeper` · 40 min · 520 kcal · 24g P
@@ -269,6 +285,7 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 - [Hearty Roux-Thickened Chicken Noodle Soup](recipes/hearty-chicken-noodle-soup.md) — `untested` · 60 min · 535 kcal · 36g P · kid-friendly
 - [Mushroom & Parmesan (or Taleggio) Risotto](recipes/mushroom-parmesan-risotto.md) — `untested` · 45 min · 735 kcal · 19g P · kid-friendly
 - [One-Pan Creamy Gnocchi with Sausage](recipes/creamy-sausage-gnocchi.md) — `untested` · 30 min · 820 kcal · 27g P · kid-friendly
+- [One-Pan Light Beef & Mushroom Stroganoff (Greek Yogurt Sauce)](recipes/light-beef-mushroom-stroganoff-skillet.md) — `untested` · 30 min · 475 kcal · 42g P · kid-friendly
 - [Orecchiette with Sausage & Broccolini](recipes/orecchiette-sausage-broccolini.md) — `keeper` · 40 min · 955 kcal · 40g P · kid-friendly
 - [Pappardelle Bolognese](recipes/pappardelle-bolognese.md) — `keeper` · 225 min · 935 kcal · 41g P · kid-friendly
 - [Pasta alla Norcina](recipes/pasta-alla-norcina.md) — `untested` · 35 min · 1110 kcal · 39g P · kid-friendly
@@ -286,6 +303,7 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 ### creamy
 
 - [One-Pan Creamy Gnocchi with Sausage](recipes/creamy-sausage-gnocchi.md) — `untested` · 30 min · 820 kcal · 27g P · kid-friendly
+- [One-Pan Light Beef & Mushroom Stroganoff (Greek Yogurt Sauce)](recipes/light-beef-mushroom-stroganoff-skillet.md) — `untested` · 30 min · 475 kcal · 42g P · kid-friendly
 - [Pasta alla Norcina](recipes/pasta-alla-norcina.md) — `untested` · 35 min · 1110 kcal · 39g P · kid-friendly
 - [Spicy Rigatoni alla Vodka](recipes/spicy-rigatoni-alla-vodka.md) — `keeper` · 45 min · 955 kcal · 25g P
 
@@ -319,14 +337,18 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 ### green-beans
 
+- [Air-Fryer Garlic-Herb Pork Tenderloin Medallions & Roasted Veggies](recipes/air-fryer-garlic-herb-pork-tenderloin-medallions.md) — `untested` · 25 min · 430 kcal · 42g P · kid-friendly
 - [Sheet-Pan Honey-Mustard Pork Tenderloin with Sweet Potatoes & Green Beans](recipes/sheet-pan-pork-tenderloin-sweet-potatoes.md) — `maybe` · 35 min · 535 kcal · 52g P · kid-friendly
 
 ### healthy-weeknight
 
+- [Air-Fryer Garlic-Herb Pork Tenderloin Medallions & Roasted Veggies](recipes/air-fryer-garlic-herb-pork-tenderloin-medallions.md) — `untested` · 25 min · 430 kcal · 42g P · kid-friendly
+- [Air-Fryer Greek Chicken Meatball & Tzatziki Bowls](recipes/air-fryer-greek-chicken-meatball-bowls.md) — `untested` · 30 min · 485 kcal · 44g P · kid-friendly
 - [Air-Fryer Mild Baja Mahi-Mahi Fish Taco Bowls](recipes/air-fryer-mahi-mahi-taco-bowls.md) — `untested` · 25 min · 500 kcal · 43g P · kid-friendly
 - [Blues Hog Chicken with Garlic Spinach and Roasted Peppers (Air Fryer)](recipes/blues-hog-chicken-spinach-peppers.md) — `keeper` · 35 min · 395 kcal · 54g P · kid-friendly
 - [One-Pan Lean Beef & Zucchini "Cheeseburger" Pasta Skillet](recipes/lean-beef-zucchini-pasta-skillet.md) — `untested` · 35 min · 580 kcal · 44g P · kid-friendly
 - [One-Pan Lemon Herb Chicken & Orzo Skillet](recipes/lemon-herb-chicken-orzo-skillet.md) — `maybe` · 35 min · 485 kcal · 51g P · kid-friendly
+- [One-Pan Light Beef & Mushroom Stroganoff (Greek Yogurt Sauce)](recipes/light-beef-mushroom-stroganoff-skillet.md) — `untested` · 30 min · 475 kcal · 42g P · kid-friendly
 - [One-Pan Sweet & Mild Chicken Teriyaki Rice & Broccoli Skillet](recipes/chicken-teriyaki-rice-broccoli-skillet.md) — `untested` · 35 min · 535 kcal · 49g P · kid-friendly
 - [One-Pan Turkey Enchilada Skillet](recipes/turkey-enchilada-skillet.md) — `untested` · 35 min · 520 kcal · 31g P · kid-friendly
 - [Sheet-Pan Honey-Garlic Salmon & Broccoli Bowls](recipes/sheet-pan-honey-garlic-salmon.md) — `maybe` · 30 min · 695 kcal · 51g P · kid-friendly
@@ -334,11 +356,14 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 ### high-protein
 
+- [Air-Fryer Garlic-Herb Pork Tenderloin Medallions & Roasted Veggies](recipes/air-fryer-garlic-herb-pork-tenderloin-medallions.md) — `untested` · 25 min · 430 kcal · 42g P · kid-friendly
+- [Air-Fryer Greek Chicken Meatball & Tzatziki Bowls](recipes/air-fryer-greek-chicken-meatball-bowls.md) — `untested` · 30 min · 485 kcal · 44g P · kid-friendly
 - [Air-Fryer Mild Baja Mahi-Mahi Fish Taco Bowls](recipes/air-fryer-mahi-mahi-taco-bowls.md) — `untested` · 25 min · 500 kcal · 43g P · kid-friendly
 - [Blues Hog Chicken with Garlic Spinach and Roasted Peppers (Air Fryer)](recipes/blues-hog-chicken-spinach-peppers.md) — `keeper` · 35 min · 395 kcal · 54g P · kid-friendly
 - [Hearty Roux-Thickened Chicken Noodle Soup](recipes/hearty-chicken-noodle-soup.md) — `untested` · 60 min · 535 kcal · 36g P · kid-friendly
 - [One-Pan Lean Beef & Zucchini "Cheeseburger" Pasta Skillet](recipes/lean-beef-zucchini-pasta-skillet.md) — `untested` · 35 min · 580 kcal · 44g P · kid-friendly
 - [One-Pan Lemon Herb Chicken & Orzo Skillet](recipes/lemon-herb-chicken-orzo-skillet.md) — `maybe` · 35 min · 485 kcal · 51g P · kid-friendly
+- [One-Pan Light Beef & Mushroom Stroganoff (Greek Yogurt Sauce)](recipes/light-beef-mushroom-stroganoff-skillet.md) — `untested` · 30 min · 475 kcal · 42g P · kid-friendly
 - [One-Pan Sweet & Mild Chicken Teriyaki Rice & Broccoli Skillet](recipes/chicken-teriyaki-rice-broccoli-skillet.md) — `untested` · 35 min · 535 kcal · 49g P · kid-friendly
 - [One-Pan Turkey Enchilada Skillet](recipes/turkey-enchilada-skillet.md) — `untested` · 35 min · 520 kcal · 31g P · kid-friendly
 - [Parmesan Crusted Chicken Caesar (Air Fryer)](recipes/parmesan-crusted-chicken-caesar.md) — `tweak` · 35 min · 505 kcal · 39g P · kid-friendly
@@ -364,21 +389,25 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 ### meatballs
 
+- [Air-Fryer Greek Chicken Meatball & Tzatziki Bowls](recipes/air-fryer-greek-chicken-meatball-bowls.md) — `untested` · 30 min · 485 kcal · 44g P · kid-friendly
 - [Spaghetti & Small Meatballs in Marcella's Tomato Butter Sauce](recipes/spaghetti-meatballs-marcella.md) — `untested` · 75 min · 885 kcal · 37g P · kid-friendly
 
 ### mushrooms
 
 - [Mushroom & Parmesan (or Taleggio) Risotto](recipes/mushroom-parmesan-risotto.md) — `untested` · 45 min · 735 kcal · 19g P · kid-friendly
+- [One-Pan Light Beef & Mushroom Stroganoff (Greek Yogurt Sauce)](recipes/light-beef-mushroom-stroganoff-skillet.md) — `untested` · 30 min · 475 kcal · 42g P · kid-friendly
 
 ### noodles
 
 - [Hearty Roux-Thickened Chicken Noodle Soup](recipes/hearty-chicken-noodle-soup.md) — `untested` · 60 min · 535 kcal · 36g P · kid-friendly
+- [One-Pan Light Beef & Mushroom Stroganoff (Greek Yogurt Sauce)](recipes/light-beef-mushroom-stroganoff-skillet.md) — `untested` · 30 min · 475 kcal · 42g P · kid-friendly
 
 ### one-pan
 
 - [One-Pan Creamy Gnocchi with Sausage](recipes/creamy-sausage-gnocchi.md) — `untested` · 30 min · 820 kcal · 27g P · kid-friendly
 - [One-Pan Lean Beef & Zucchini "Cheeseburger" Pasta Skillet](recipes/lean-beef-zucchini-pasta-skillet.md) — `untested` · 35 min · 580 kcal · 44g P · kid-friendly
 - [One-Pan Lemon Herb Chicken & Orzo Skillet](recipes/lemon-herb-chicken-orzo-skillet.md) — `maybe` · 35 min · 485 kcal · 51g P · kid-friendly
+- [One-Pan Light Beef & Mushroom Stroganoff (Greek Yogurt Sauce)](recipes/light-beef-mushroom-stroganoff-skillet.md) — `untested` · 30 min · 475 kcal · 42g P · kid-friendly
 - [One-Pan Sweet & Mild Chicken Teriyaki Rice & Broccoli Skillet](recipes/chicken-teriyaki-rice-broccoli-skillet.md) — `untested` · 35 min · 535 kcal · 49g P · kid-friendly
 - [One-Pan Turkey Enchilada Skillet](recipes/turkey-enchilada-skillet.md) — `untested` · 35 min · 520 kcal · 31g P · kid-friendly
 
@@ -391,6 +420,7 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 - [One-Pan Creamy Gnocchi with Sausage](recipes/creamy-sausage-gnocchi.md) — `untested` · 30 min · 820 kcal · 27g P · kid-friendly
 - [One-Pan Lean Beef & Zucchini "Cheeseburger" Pasta Skillet](recipes/lean-beef-zucchini-pasta-skillet.md) — `untested` · 35 min · 580 kcal · 44g P · kid-friendly
 - [One-Pan Lemon Herb Chicken & Orzo Skillet](recipes/lemon-herb-chicken-orzo-skillet.md) — `maybe` · 35 min · 485 kcal · 51g P · kid-friendly
+- [One-Pan Light Beef & Mushroom Stroganoff (Greek Yogurt Sauce)](recipes/light-beef-mushroom-stroganoff-skillet.md) — `untested` · 30 min · 475 kcal · 42g P · kid-friendly
 - [Orecchiette with Sausage & Broccolini](recipes/orecchiette-sausage-broccolini.md) — `keeper` · 40 min · 955 kcal · 40g P · kid-friendly
 - [Pappardelle Bolognese](recipes/pappardelle-bolognese.md) — `keeper` · 225 min · 935 kcal · 41g P · kid-friendly
 - [Pasta alla Norcina](recipes/pasta-alla-norcina.md) — `untested` · 35 min · 1110 kcal · 39g P · kid-friendly
@@ -403,6 +433,7 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 ### pork
 
+- [Air-Fryer Garlic-Herb Pork Tenderloin Medallions & Roasted Veggies](recipes/air-fryer-garlic-herb-pork-tenderloin-medallions.md) — `untested` · 25 min · 430 kcal · 42g P · kid-friendly
 - [Pappardelle Bolognese](recipes/pappardelle-bolognese.md) — `keeper` · 225 min · 935 kcal · 41g P · kid-friendly
 - [Sheet-Pan Honey-Mustard Pork Tenderloin with Sweet Potatoes & Green Beans](recipes/sheet-pan-pork-tenderloin-sweet-potatoes.md) — `maybe` · 35 min · 535 kcal · 52g P · kid-friendly
 - [Spaghetti & Small Meatballs in Marcella's Tomato Butter Sauce](recipes/spaghetti-meatballs-marcella.md) — `untested` · 75 min · 885 kcal · 37g P · kid-friendly
@@ -413,6 +444,7 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 ### rice
 
+- [Air-Fryer Greek Chicken Meatball & Tzatziki Bowls](recipes/air-fryer-greek-chicken-meatball-bowls.md) — `untested` · 30 min · 485 kcal · 44g P · kid-friendly
 - [Air-Fryer Mild Baja Mahi-Mahi Fish Taco Bowls](recipes/air-fryer-mahi-mahi-taco-bowls.md) — `untested` · 25 min · 500 kcal · 43g P · kid-friendly
 - [Mushroom & Parmesan (or Taleggio) Risotto](recipes/mushroom-parmesan-risotto.md) — `untested` · 45 min · 735 kcal · 19g P · kid-friendly
 - [One-Pan Sweet & Mild Chicken Teriyaki Rice & Broccoli Skillet](recipes/chicken-teriyaki-rice-broccoli-skillet.md) — `untested` · 35 min · 535 kcal · 49g P · kid-friendly
@@ -495,6 +527,7 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 ### zucchini
 
+- [Air-Fryer Greek Chicken Meatball & Tzatziki Bowls](recipes/air-fryer-greek-chicken-meatball-bowls.md) — `untested` · 30 min · 485 kcal · 44g P · kid-friendly
 - [One-Pan Lean Beef & Zucchini "Cheeseburger" Pasta Skillet](recipes/lean-beef-zucchini-pasta-skillet.md) — `untested` · 35 min · 580 kcal · 44g P · kid-friendly
 - [One-Pan Lemon Herb Chicken & Orzo Skillet](recipes/lemon-herb-chicken-orzo-skillet.md) — `maybe` · 35 min · 485 kcal · 51g P · kid-friendly
 
