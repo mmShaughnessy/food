@@ -2,7 +2,7 @@
 
 # Food & Recipes
 
-**24 recipes** indexed from `recipes/*.md` — browse by ingredient, protein, or method in [TAGS.md](TAGS.md).
+**45 recipes** indexed from `recipes/*.md` — browse by ingredient, protein, or method in [TAGS.md](TAGS.md).
 
 - **Tag & Filter Index:** [TAGS.md](TAGS.md)
 - **Frontmatter Schema:** [docs/FRONTMATTER_GUIDE.md](docs/FRONTMATTER_GUIDE.md)
@@ -13,16 +13,24 @@
 
 | Recipe | Status | Protein | Method | Time | Kid | Cal | P (g) |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
+| [Cucumber Bag Salad with Miso-Poppy Dressing](recipes/cucumber-bag-salad-miso-poppy.md) | `untested` | none | no-cook | 15m | Yes | 225 | 4 |
+| [Spicy Coconut-Smothered Green Beans](recipes/spicy-coconut-smothered-green-beans.md) | `untested` | none | skillet | 25m | No | 365 | 6 |
+| [Crispy, Crunchy Brocc & Grains with So. Much. Mint.](recipes/crispy-crunchy-brocc-and-grains.md) | `untested` | none | oven, stovetop, skillet | 35m | Yes | 375 | 11 |
 | [Blues Hog Chicken with Garlic Spinach and Roasted Peppers (Air Fryer)](recipes/blues-hog-chicken-spinach-peppers.md) | `keeper` | chicken | air-fryer, oven, stovetop | 35m | Yes | 395 | 54 |
 | [Air-Fryer Garlic-Herb Pork Tenderloin Medallions & Roasted Veggies](recipes/air-fryer-garlic-herb-pork-tenderloin-medallions.md) | `untested` | pork | air-fryer, oven | 25m | Yes | 430 | 42 |
 | [One-Pan Light Beef & Mushroom Stroganoff (Greek Yogurt Sauce)](recipes/light-beef-mushroom-stroganoff-skillet.md) | `untested` | beef | skillet | 30m | Yes | 475 | 42 |
 | [Air-Fryer Greek Chicken Meatball & Tzatziki Bowls](recipes/air-fryer-greek-chicken-meatball-bowls.md) | `untested` | chicken | air-fryer | 30m | Yes | 485 | 44 |
+| [Blistered Peppers with Torn Halloumi & Warm Shallot Dressing](recipes/blistered-peppers-torn-halloumi-warm-shallot-dressing.md) | `untested` | none | grill, skillet | 25m | Yes | 490 | 17 |
 | [Air-Fryer Mild Baja Mahi-Mahi Fish Taco Bowls](recipes/air-fryer-mahi-mahi-taco-bowls.md) | `untested` | fish | air-fryer | 25m | Yes | 500 | 43 |
 | [One-Pan Turkey Enchilada Skillet](recipes/turkey-enchilada-skillet.md) | `untested` | turkey | skillet | 35m | Yes | 520 | 31 |
+| [Raw & Roasted Cauli Salad with Creamy, Dreamy Vegan Ranch](recipes/raw-roasted-cauli-salad-vegan-ranch.md) | `untested` | tofu | oven | 55m | Yes | 520 | 11 |
 | [One-Pan Sweet & Mild Chicken Teriyaki Rice & Broccoli Skillet](recipes/chicken-teriyaki-rice-broccoli-skillet.md) | `untested` | chicken | skillet | 35m | Yes | 535 | 49 |
 | [One-Pan Lean Beef & Zucchini "Cheeseburger" Pasta Skillet](recipes/lean-beef-zucchini-pasta-skillet.md) | `untested` | beef | skillet | 35m | Yes | 580 | 44 |
+| [Cold Noodles with Grated Tomato Sauce & Chili Oil](recipes/cold-noodles-with-grated-tomato-sauce-and-chili-oil.md) | `untested` | eggs | stovetop | 25m | Yes | 635 | 22 |
+| [Spiced Lentil Burger with a Very Special Sauce](recipes/spiced-lentil-burger-very-special-sauce.md) | `untested` | none | stovetop, skillet | 50m | Yes | 700 | 22 |
+| [Skirt Steak with Juicy Tomatoes & Salsa Macha](recipes/skirt-steak-tomatoes-salsa-macha.md) | `untested` | beef | skillet, stovetop | 25m | Yes | 755 | 43 |
 
-## All Recipes (21)
+## All Recipes (42)
 
 | Recipe | Status | Protein | Method | Time | Kid | Cal | P (g) |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -37,8 +45,22 @@
 | [Air-Fryer Greek Chicken Meatball & Tzatziki Bowls](recipes/air-fryer-greek-chicken-meatball-bowls.md) | `untested` | chicken | air-fryer | 30m | Yes | 485 | 44 |
 | [Air-Fryer Mild Baja Mahi-Mahi Fish Taco Bowls](recipes/air-fryer-mahi-mahi-taco-bowls.md) | `untested` | fish | air-fryer | 25m | Yes | 500 | 43 |
 | [Apple Cider Donut Cookie Sandwiches (with Salted Caramel)](recipes/apple-cider-donut-cookie-sandwiches.md) | `untested` | none | oven, stovetop | 90m | Yes | 565 | 4 |
+| [Benny's Tender Tenders](recipes/bennys-tender-tenders.md) | `untested` | chicken | skillet | 40m | Yes | 850 | 58 |
+| [Blistered Peppers with Torn Halloumi & Warm Shallot Dressing](recipes/blistered-peppers-torn-halloumi-warm-shallot-dressing.md) | `untested` | none | grill, skillet | 25m | Yes | 490 | 17 |
+| [Broken Noodle Bolognese](recipes/broken-noodle-bolognese.md) | `untested` | beef, sausage | stovetop | 210m | No | 860 | 40 |
+| [Chicken Salad with Coconut Crunch](recipes/chicken-salad-coconut-crunch.md) | `untested` | chicken, eggs | oven | 35m | Yes | 690 | 32 |
+| [Cold Noodles with Grated Tomato Sauce & Chili Oil](recipes/cold-noodles-with-grated-tomato-sauce-and-chili-oil.md) | `untested` | eggs | stovetop | 25m | Yes | 635 | 22 |
+| [Crispy Orecchiette with Spicy Sausage & Collard Ragù](recipes/crispy-orecchiette-with-spicy-sausage-and-collard-ragu.md) | `untested` | sausage | stovetop, skillet | 35m | No | 850 | 33 |
+| [Crispy Potato Skins with Fried Herb Aioli](recipes/crispy-potato-skins-fried-herb-aioli.md) | `untested` | none | oven, skillet | 130m | Yes | 410 | 4 |
+| [Crispy Salmon with Coconut Rice & Crackle Sauce](recipes/crispy-salmon-coconut-rice-crackle-sauce.md) | `untested` | fish | stovetop, skillet | 35m | Yes | 1160 | 50 |
+| [Crispy, Crunchy Brocc & Grains with So. Much. Mint.](recipes/crispy-crunchy-brocc-and-grains.md) | `untested` | none | oven, stovetop, skillet | 35m | Yes | 375 | 11 |
+| [Cucumber Bag Salad with Miso-Poppy Dressing](recipes/cucumber-bag-salad-miso-poppy.md) | `untested` | none | no-cook | 15m | Yes | 225 | 4 |
+| [Drunken Cacio e Pepe](recipes/drunken-cacio-e-pepe.md) | `untested` | none | stovetop | 30m | No | 780 | 21 |
 | [Gourmet White Castle Sliders (Onion-Steamed)](recipes/white-castle-sliders.md) | `untested` | beef | skillet | 30m | Yes | 275 | 13 |
 | [Hearty Roux-Thickened Chicken Noodle Soup](recipes/hearty-chicken-noodle-soup.md) | `untested` | chicken | stovetop | 60m | Yes | 535 | 36 |
+| [Le Grand Green Grilled Aioli](recipes/le-grand-green-grilled-aioli.md) | `untested` | none | grill | 30m | Yes | 600 | 9 |
+| [Miso-Braised Chicken & Leeks](recipes/miso-braised-chicken-and-leeks.md) | `untested` | chicken | stovetop, oven | 80m | Yes | 510 | 32 |
+| [Mollz Ballz](recipes/mollz-ballz.md) | `untested` | beef, sausage | stovetop | 45m | Yes | 875 | 43 |
 | [Mushroom & Parmesan (or Taleggio) Risotto](recipes/mushroom-parmesan-risotto.md) | `untested` | none | stovetop, skillet | 45m | Yes | 735 | 19 |
 | [One-Pan Creamy Gnocchi with Sausage](recipes/creamy-sausage-gnocchi.md) | `untested` | sausage | skillet | 30m | Yes | 820 | 27 |
 | [One-Pan Lean Beef & Zucchini "Cheeseburger" Pasta Skillet](recipes/lean-beef-zucchini-pasta-skillet.md) | `untested` | beef | skillet | 35m | Yes | 580 | 44 |
@@ -46,7 +68,14 @@
 | [One-Pan Sweet & Mild Chicken Teriyaki Rice & Broccoli Skillet](recipes/chicken-teriyaki-rice-broccoli-skillet.md) | `untested` | chicken | skillet | 35m | Yes | 535 | 49 |
 | [One-Pan Turkey Enchilada Skillet](recipes/turkey-enchilada-skillet.md) | `untested` | turkey | skillet | 35m | Yes | 520 | 31 |
 | [Pasta alla Norcina](recipes/pasta-alla-norcina.md) | `untested` | sausage | stovetop, skillet | 35m | Yes | 1110 | 39 |
+| [Ramen Noodles with Shrooms & Soy Butter](recipes/ramen-noodles-with-shrooms-and-soy-butter.md) | `untested` | none | stovetop | 30m | Yes | 700 | 21 |
+| [Raw & Roasted Cauli Salad with Creamy, Dreamy Vegan Ranch](recipes/raw-roasted-cauli-salad-vegan-ranch.md) | `untested` | tofu | oven | 55m | Yes | 520 | 11 |
+| [Shells, Peas & Buttermilk](recipes/shells-peas-and-buttermilk.md) | `untested` | none | stovetop | 25m | Yes | 665 | 25 |
+| [Skirt Steak with Juicy Tomatoes & Salsa Macha](recipes/skirt-steak-tomatoes-salsa-macha.md) | `untested` | beef | skillet, stovetop | 25m | Yes | 755 | 43 |
 | [Spaghetti & Small Meatballs in Marcella's Tomato Butter Sauce](recipes/spaghetti-meatballs-marcella.md) | `untested` | beef, pork | oven, stovetop | 75m | Yes | 885 | 37 |
+| [Spiced Lentil Burger with a Very Special Sauce](recipes/spiced-lentil-burger-very-special-sauce.md) | `untested` | none | stovetop, skillet | 50m | Yes | 700 | 22 |
+| [Spicy Coconut-Smothered Green Beans](recipes/spicy-coconut-smothered-green-beans.md) | `untested` | none | skillet | 25m | No | 365 | 6 |
+| [Spicy Green Fregola with Salty Yog](recipes/spicy-green-fregola-salty-yog.md) | `untested` | none | stovetop | 20m | No | 595 | 13 |
 
 ## Maybe / Ideas (3)
 
