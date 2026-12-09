@@ -18,6 +18,7 @@ tags:
   - bowls
   - healthy-weeknight
   - high-protein
+  - meal-prep
 nutrition:
   calories: 485
   protein_g: 44
