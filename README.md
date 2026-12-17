@@ -2,7 +2,7 @@
 
 # Food & Recipes
 
-**45 recipes** indexed from `recipes/*.md` — browse by ingredient, protein, or method in [TAGS.md](TAGS.md).
+**47 recipes** indexed from `recipes/*.md` — browse by ingredient, protein, or method in [TAGS.md](TAGS.md).
 
 - **Tag & Filter Index:** [TAGS.md](TAGS.md)
 - **Frontmatter Schema:** [docs/FRONTMATTER_GUIDE.md](docs/FRONTMATTER_GUIDE.md)
@@ -30,7 +30,7 @@
 | [Spiced Lentil Burger with a Very Special Sauce](recipes/spiced-lentil-burger-very-special-sauce.md) | `untested` | none | stovetop, skillet | 50m | Yes | 700 | 22 |
 | [Skirt Steak with Juicy Tomatoes & Salsa Macha](recipes/skirt-steak-tomatoes-salsa-macha.md) | `untested` | beef | skillet, stovetop | 25m | Yes | 755 | 43 |
 
-## All Recipes (42)
+## All Recipes (44)
 
 | Recipe | Status | Protein | Method | Time | Kid | Cal | P (g) |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -56,6 +56,8 @@
 | [Crispy, Crunchy Brocc & Grains with So. Much. Mint.](recipes/crispy-crunchy-brocc-and-grains.md) | `untested` | none | oven, stovetop, skillet | 35m | Yes | 375 | 11 |
 | [Cucumber Bag Salad with Miso-Poppy Dressing](recipes/cucumber-bag-salad-miso-poppy.md) | `untested` | none | no-cook | 15m | Yes | 225 | 4 |
 | [Drunken Cacio e Pepe](recipes/drunken-cacio-e-pepe.md) | `untested` | none | stovetop | 30m | No | 780 | 21 |
+| [French Bistro Butter-Basted Steak with Red Wine Shallot Sauce](recipes/french-bistro-steak-red-wine-shallot-sauce.md) | `untested` | beef | skillet, stovetop | 35m | Yes | 850 | 67 |
+| [French Bistro Steak au Poivre with Brandy Peppercorn Sauce](recipes/steak-au-poivre-brandy-peppercorn-sauce.md) | `untested` | beef | skillet, stovetop | 35m | Yes | 960 | 68 |
 | [Gourmet White Castle Sliders (Onion-Steamed)](recipes/white-castle-sliders.md) | `untested` | beef | skillet | 30m | Yes | 275 | 13 |
 | [Hearty Roux-Thickened Chicken Noodle Soup](recipes/hearty-chicken-noodle-soup.md) | `untested` | chicken | stovetop | 60m | Yes | 535 | 36 |
 | [Le Grand Green Grilled Aioli](recipes/le-grand-green-grilled-aioli.md) | `untested` | none | grill | 30m | Yes | 600 | 9 |

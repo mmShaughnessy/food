@@ -6,7 +6,7 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 ## By Cuisine
 
-[`american`](#cuisine-american) (15) · [`asian`](#cuisine-asian) (8) · [`french`](#cuisine-french) (1) · [`italian`](#cuisine-italian) (13) · [`mediterranean`](#cuisine-mediterranean) (5) · [`tex-mex`](#cuisine-tex-mex) (3)
+[`american`](#cuisine-american) (15) · [`asian`](#cuisine-asian) (8) · [`french`](#cuisine-french) (3) · [`italian`](#cuisine-italian) (13) · [`mediterranean`](#cuisine-mediterranean) (5) · [`tex-mex`](#cuisine-tex-mex) (3)
 
 ### cuisine: american
 
@@ -39,6 +39,8 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 ### cuisine: french
 
+- [French Bistro Butter-Basted Steak with Red Wine Shallot Sauce](recipes/french-bistro-steak-red-wine-shallot-sauce.md) — `untested` · 35 min · 850 kcal · 67g P · kid-friendly
+- [French Bistro Steak au Poivre with Brandy Peppercorn Sauce](recipes/steak-au-poivre-brandy-peppercorn-sauce.md) — `untested` · 35 min · 960 kcal · 68g P · kid-friendly
 - [Le Grand Green Grilled Aioli](recipes/le-grand-green-grilled-aioli.md) — `untested` · 30 min · 600 kcal · 9g P · kid-friendly
 
 ### cuisine: italian
@@ -77,7 +79,7 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 ## By Status
 
-[`keeper`](#status-keeper) (6) · [`tweak`](#status-tweak) (1) · [`untested`](#status-untested) (35) · [`maybe`](#status-maybe) (3)
+[`keeper`](#status-keeper) (6) · [`tweak`](#status-tweak) (1) · [`untested`](#status-untested) (37) · [`maybe`](#status-maybe) (3)
 
 ### status: keeper
 
@@ -109,6 +111,8 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 - [Crispy, Crunchy Brocc & Grains with So. Much. Mint.](recipes/crispy-crunchy-brocc-and-grains.md) — 35 min · 375 kcal · 11g P · kid-friendly
 - [Cucumber Bag Salad with Miso-Poppy Dressing](recipes/cucumber-bag-salad-miso-poppy.md) — 15 min · 225 kcal · 4g P · kid-friendly
 - [Drunken Cacio e Pepe](recipes/drunken-cacio-e-pepe.md) — 30 min · 780 kcal · 21g P
+- [French Bistro Butter-Basted Steak with Red Wine Shallot Sauce](recipes/french-bistro-steak-red-wine-shallot-sauce.md) — 35 min · 850 kcal · 67g P · kid-friendly
+- [French Bistro Steak au Poivre with Brandy Peppercorn Sauce](recipes/steak-au-poivre-brandy-peppercorn-sauce.md) — 35 min · 960 kcal · 68g P · kid-friendly
 - [Gourmet White Castle Sliders (Onion-Steamed)](recipes/white-castle-sliders.md) — 30 min · 275 kcal · 13g P · kid-friendly
 - [Hearty Roux-Thickened Chicken Noodle Soup](recipes/hearty-chicken-noodle-soup.md) — 60 min · 535 kcal · 36g P · kid-friendly
 - [Le Grand Green Grilled Aioli](recipes/le-grand-green-grilled-aioli.md) — 30 min · 600 kcal · 9g P · kid-friendly
@@ -142,11 +146,13 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 ## By Protein
 
-[`beef`](#protein-beef) (9) · [`chicken`](#protein-chicken) (10) · [`eggs`](#protein-eggs) (2) · [`fish`](#protein-fish) (3) · [`none`](#protein-none) (14) · [`pork`](#protein-pork) (4) · [`sausage`](#protein-sausage) (6) · [`tofu`](#protein-tofu) (1) · [`turkey`](#protein-turkey) (1)
+[`beef`](#protein-beef) (11) · [`chicken`](#protein-chicken) (10) · [`eggs`](#protein-eggs) (2) · [`fish`](#protein-fish) (3) · [`none`](#protein-none) (14) · [`pork`](#protein-pork) (4) · [`sausage`](#protein-sausage) (6) · [`tofu`](#protein-tofu) (1) · [`turkey`](#protein-turkey) (1)
 
 ### protein: beef
 
 - [Broken Noodle Bolognese](recipes/broken-noodle-bolognese.md) — `untested` · 210 min · 860 kcal · 40g P
+- [French Bistro Butter-Basted Steak with Red Wine Shallot Sauce](recipes/french-bistro-steak-red-wine-shallot-sauce.md) — `untested` · 35 min · 850 kcal · 67g P · kid-friendly
+- [French Bistro Steak au Poivre with Brandy Peppercorn Sauce](recipes/steak-au-poivre-brandy-peppercorn-sauce.md) — `untested` · 35 min · 960 kcal · 68g P · kid-friendly
 - [Gourmet White Castle Sliders (Onion-Steamed)](recipes/white-castle-sliders.md) — `untested` · 30 min · 275 kcal · 13g P · kid-friendly
 - [Mollz Ballz](recipes/mollz-ballz.md) — `untested` · 45 min · 875 kcal · 43g P · kid-friendly
 - [One-Pan Lean Beef & Zucchini "Cheeseburger" Pasta Skillet](recipes/lean-beef-zucchini-pasta-skillet.md) — `untested` · 35 min · 580 kcal · 44g P · kid-friendly
@@ -227,7 +233,7 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 ## By Method
 
-[`air-fryer`](#method-air-fryer) (6) · [`grill`](#method-grill) (2) · [`no-cook`](#method-no-cook) (1) · [`oven`](#method-oven) (12) · [`skillet`](#method-skillet) (21) · [`stovetop`](#method-stovetop) (22)
+[`air-fryer`](#method-air-fryer) (6) · [`grill`](#method-grill) (2) · [`no-cook`](#method-no-cook) (1) · [`oven`](#method-oven) (12) · [`skillet`](#method-skillet) (23) · [`stovetop`](#method-stovetop) (24)
 
 ### method: air-fryer
 
@@ -270,6 +276,8 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 - [Crispy Potato Skins with Fried Herb Aioli](recipes/crispy-potato-skins-fried-herb-aioli.md) — `untested` · 130 min · 410 kcal · 4g P · kid-friendly
 - [Crispy Salmon with Coconut Rice & Crackle Sauce](recipes/crispy-salmon-coconut-rice-crackle-sauce.md) — `untested` · 35 min · 1160 kcal · 50g P · kid-friendly
 - [Crispy, Crunchy Brocc & Grains with So. Much. Mint.](recipes/crispy-crunchy-brocc-and-grains.md) — `untested` · 35 min · 375 kcal · 11g P · kid-friendly
+- [French Bistro Butter-Basted Steak with Red Wine Shallot Sauce](recipes/french-bistro-steak-red-wine-shallot-sauce.md) — `untested` · 35 min · 850 kcal · 67g P · kid-friendly
+- [French Bistro Steak au Poivre with Brandy Peppercorn Sauce](recipes/steak-au-poivre-brandy-peppercorn-sauce.md) — `untested` · 35 min · 960 kcal · 68g P · kid-friendly
 - [Gourmet White Castle Sliders (Onion-Steamed)](recipes/white-castle-sliders.md) — `untested` · 30 min · 275 kcal · 13g P · kid-friendly
 - [Mushroom & Parmesan (or Taleggio) Risotto](recipes/mushroom-parmesan-risotto.md) — `untested` · 45 min · 735 kcal · 19g P · kid-friendly
 - [One-Pan Creamy Gnocchi with Sausage](recipes/creamy-sausage-gnocchi.md) — `untested` · 30 min · 820 kcal · 27g P · kid-friendly
@@ -296,6 +304,8 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 - [Crispy Salmon with Coconut Rice & Crackle Sauce](recipes/crispy-salmon-coconut-rice-crackle-sauce.md) — `untested` · 35 min · 1160 kcal · 50g P · kid-friendly
 - [Crispy, Crunchy Brocc & Grains with So. Much. Mint.](recipes/crispy-crunchy-brocc-and-grains.md) — `untested` · 35 min · 375 kcal · 11g P · kid-friendly
 - [Drunken Cacio e Pepe](recipes/drunken-cacio-e-pepe.md) — `untested` · 30 min · 780 kcal · 21g P
+- [French Bistro Butter-Basted Steak with Red Wine Shallot Sauce](recipes/french-bistro-steak-red-wine-shallot-sauce.md) — `untested` · 35 min · 850 kcal · 67g P · kid-friendly
+- [French Bistro Steak au Poivre with Brandy Peppercorn Sauce](recipes/steak-au-poivre-brandy-peppercorn-sauce.md) — `untested` · 35 min · 960 kcal · 68g P · kid-friendly
 - [Hearty Roux-Thickened Chicken Noodle Soup](recipes/hearty-chicken-noodle-soup.md) — `untested` · 60 min · 535 kcal · 36g P · kid-friendly
 - [Miso-Braised Chicken & Leeks](recipes/miso-braised-chicken-and-leeks.md) — `untested` · 80 min · 510 kcal · 32g P · kid-friendly
 - [Mollz Ballz](recipes/mollz-ballz.md) — `untested` · 45 min · 875 kcal · 43g P · kid-friendly
@@ -317,7 +327,7 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 ## By Tag
 
-[`apple-cider`](#apple-cider) (1) · [`baking`](#baking) (1) · [`bar-food`](#bar-food) (3) · [`beef`](#beef) (9) · [`bell-peppers`](#bell-peppers) (1) · [`black-beans`](#black-beans) (1) · [`bolognese`](#bolognese) (1) · [`bowls`](#bowls) (4) · [`broccoli`](#broccoli) (3) · [`broccolini`](#broccolini) (1) · [`buffalo`](#buffalo) (1) · [`caesar`](#caesar) (1) · [`caramel`](#caramel) (1) · [`cauliflower`](#cauliflower) (1) · [`cheddar`](#cheddar) (1) · [`chicken`](#chicken) (10) · [`chickpeas`](#chickpeas) (2) · [`coconut`](#coconut) (3) · [`cod`](#cod) (1) · [`comfort`](#comfort) (18) · [`cookies`](#cookies) (1) · [`corn`](#corn) (1) · [`creamy`](#creamy) (8) · [`crowd-pleaser`](#crowd-pleaser) (9) · [`crunchy`](#crunchy) (1) · [`cucumber`](#cucumber) (2) · [`date-night`](#date-night) (1) · [`dessert`](#dessert) (1) · [`dill`](#dill) (1) · [`edamame`](#edamame) (2) · [`eggs`](#eggs) (1) · [`fall`](#fall) (1) · [`farro`](#farro) (1) · [`fish`](#fish) (3) · [`gnocchi`](#gnocchi) (1) · [`grains`](#grains) (1) · [`green-beans`](#green-beans) (3) · [`greens`](#greens) (1) · [`halloumi`](#halloumi) (1) · [`healthy-weeknight`](#healthy-weeknight) (19) · [`high-protein`](#high-protein) (19) · [`italian`](#italian) (1) · [`leeks`](#leeks) (1) · [`lentils`](#lentils) (1) · [`low-carb`](#low-carb) (3) · [`mahi-mahi`](#mahi-mahi) (1) · [`make-ahead`](#make-ahead) (1) · [`meal-prep`](#meal-prep) (3) · [`meatballs`](#meatballs) (3) · [`mint`](#mint) (1) · [`miso`](#miso) (2) · [`mushrooms`](#mushrooms) (3) · [`noodles`](#noodles) (4) · [`one-pan`](#one-pan) (8) · [`orzo`](#orzo) (1) · [`pasta`](#pasta) (14) · [`peanut-butter`](#peanut-butter) (1) · [`peanuts`](#peanuts) (2) · [`peas`](#peas) (1) · [`pecorino`](#pecorino) (1) · [`peppers`](#peppers) (1) · [`pork`](#pork) (4) · [`potatoes`](#potatoes) (1) · [`quick`](#quick) (2) · [`ramen`](#ramen) (1) · [`ranch`](#ranch) (1) · [`reverse-sear`](#reverse-sear) (1) · [`rice`](#rice) (7) · [`risotto`](#risotto) (1) · [`salad`](#salad) (7) · [`salmon`](#salmon) (2) · [`sandwich`](#sandwich) (2) · [`sausage`](#sausage) (6) · [`sheet-pan`](#sheet-pan) (2) · [`sliders`](#sliders) (1) · [`slow-simmer`](#slow-simmer) (3) · [`soup`](#soup) (1) · [`spaghetti`](#spaghetti) (1) · [`spicy`](#spicy) (8) · [`spinach`](#spinach) (3) · [`steak`](#steak) (2) · [`summer`](#summer) (1) · [`sweet-potatoes`](#sweet-potatoes) (1) · [`tofu`](#tofu) (1) · [`tomatoes`](#tomatoes) (1) · [`turkey`](#turkey) (1) · [`vegan`](#vegan) (2) · [`vegetables`](#vegetables) (1) · [`vegetarian`](#vegetarian) (15) · [`vodka-sauce`](#vodka-sauce) (1) · [`wine`](#wine) (1) · [`wings`](#wings) (1) · [`zucchini`](#zucchini) (3)
+[`apple-cider`](#apple-cider) (1) · [`baking`](#baking) (1) · [`bar-food`](#bar-food) (3) · [`beef`](#beef) (11) · [`bell-peppers`](#bell-peppers) (1) · [`black-beans`](#black-beans) (1) · [`bolognese`](#bolognese) (1) · [`bowls`](#bowls) (4) · [`broccoli`](#broccoli) (3) · [`broccolini`](#broccolini) (1) · [`buffalo`](#buffalo) (1) · [`butter-basted`](#butter-basted) (2) · [`caesar`](#caesar) (1) · [`caramel`](#caramel) (1) · [`cauliflower`](#cauliflower) (1) · [`cheddar`](#cheddar) (1) · [`chicken`](#chicken) (10) · [`chickpeas`](#chickpeas) (2) · [`coconut`](#coconut) (3) · [`cod`](#cod) (1) · [`comfort`](#comfort) (18) · [`cookies`](#cookies) (1) · [`corn`](#corn) (1) · [`creamy`](#creamy) (9) · [`crowd-pleaser`](#crowd-pleaser) (9) · [`crunchy`](#crunchy) (1) · [`cucumber`](#cucumber) (2) · [`date-night`](#date-night) (3) · [`dessert`](#dessert) (1) · [`dill`](#dill) (1) · [`edamame`](#edamame) (2) · [`eggs`](#eggs) (1) · [`fall`](#fall) (1) · [`farro`](#farro) (1) · [`fish`](#fish) (3) · [`gnocchi`](#gnocchi) (1) · [`grains`](#grains) (1) · [`green-beans`](#green-beans) (3) · [`greens`](#greens) (1) · [`halloumi`](#halloumi) (1) · [`healthy-weeknight`](#healthy-weeknight) (19) · [`high-protein`](#high-protein) (21) · [`italian`](#italian) (1) · [`leeks`](#leeks) (1) · [`lentils`](#lentils) (1) · [`low-carb`](#low-carb) (5) · [`mahi-mahi`](#mahi-mahi) (1) · [`make-ahead`](#make-ahead) (1) · [`meal-prep`](#meal-prep) (3) · [`meatballs`](#meatballs) (3) · [`mint`](#mint) (1) · [`miso`](#miso) (2) · [`mushrooms`](#mushrooms) (3) · [`noodles`](#noodles) (4) · [`one-pan`](#one-pan) (8) · [`orzo`](#orzo) (1) · [`pan-sauce`](#pan-sauce) (2) · [`pasta`](#pasta) (14) · [`peanut-butter`](#peanut-butter) (1) · [`peanuts`](#peanuts) (2) · [`peas`](#peas) (1) · [`pecorino`](#pecorino) (1) · [`peppers`](#peppers) (1) · [`pork`](#pork) (4) · [`potatoes`](#potatoes) (1) · [`quick`](#quick) (2) · [`ramen`](#ramen) (1) · [`ranch`](#ranch) (1) · [`reverse-sear`](#reverse-sear) (1) · [`rice`](#rice) (7) · [`risotto`](#risotto) (1) · [`salad`](#salad) (7) · [`salmon`](#salmon) (2) · [`sandwich`](#sandwich) (2) · [`sausage`](#sausage) (6) · [`sheet-pan`](#sheet-pan) (2) · [`sliders`](#sliders) (1) · [`slow-simmer`](#slow-simmer) (3) · [`soup`](#soup) (1) · [`spaghetti`](#spaghetti) (1) · [`spicy`](#spicy) (8) · [`spinach`](#spinach) (3) · [`steak`](#steak) (4) · [`summer`](#summer) (1) · [`sweet-potatoes`](#sweet-potatoes) (1) · [`tofu`](#tofu) (1) · [`tomatoes`](#tomatoes) (1) · [`turkey`](#turkey) (1) · [`vegan`](#vegan) (2) · [`vegetables`](#vegetables) (1) · [`vegetarian`](#vegetarian) (15) · [`vodka-sauce`](#vodka-sauce) (1) · [`wine`](#wine) (1) · [`wings`](#wings) (1) · [`zucchini`](#zucchini) (3)
 
 ### apple-cider
 
@@ -336,6 +346,8 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 ### beef
 
 - [Broken Noodle Bolognese](recipes/broken-noodle-bolognese.md) — `untested` · 210 min · 860 kcal · 40g P
+- [French Bistro Butter-Basted Steak with Red Wine Shallot Sauce](recipes/french-bistro-steak-red-wine-shallot-sauce.md) — `untested` · 35 min · 850 kcal · 67g P · kid-friendly
+- [French Bistro Steak au Poivre with Brandy Peppercorn Sauce](recipes/steak-au-poivre-brandy-peppercorn-sauce.md) — `untested` · 35 min · 960 kcal · 68g P · kid-friendly
 - [Gourmet White Castle Sliders (Onion-Steamed)](recipes/white-castle-sliders.md) — `untested` · 30 min · 275 kcal · 13g P · kid-friendly
 - [Mollz Ballz](recipes/mollz-ballz.md) — `untested` · 45 min · 875 kcal · 43g P · kid-friendly
 - [One-Pan Lean Beef & Zucchini "Cheeseburger" Pasta Skillet](recipes/lean-beef-zucchini-pasta-skillet.md) — `untested` · 35 min · 580 kcal · 44g P · kid-friendly
@@ -377,6 +389,11 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 ### buffalo
 
 - [Benny's Tender Tenders](recipes/bennys-tender-tenders.md) — `untested` · 40 min · 850 kcal · 58g P · kid-friendly
+
+### butter-basted
+
+- [French Bistro Butter-Basted Steak with Red Wine Shallot Sauce](recipes/french-bistro-steak-red-wine-shallot-sauce.md) — `untested` · 35 min · 850 kcal · 67g P · kid-friendly
+- [French Bistro Steak au Poivre with Brandy Peppercorn Sauce](recipes/steak-au-poivre-brandy-peppercorn-sauce.md) — `untested` · 35 min · 960 kcal · 68g P · kid-friendly
 
 ### caesar
 
@@ -454,6 +471,7 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 ### creamy
 
 - [Drunken Cacio e Pepe](recipes/drunken-cacio-e-pepe.md) — `untested` · 30 min · 780 kcal · 21g P
+- [French Bistro Steak au Poivre with Brandy Peppercorn Sauce](recipes/steak-au-poivre-brandy-peppercorn-sauce.md) — `untested` · 35 min · 960 kcal · 68g P · kid-friendly
 - [One-Pan Creamy Gnocchi with Sausage](recipes/creamy-sausage-gnocchi.md) — `untested` · 30 min · 820 kcal · 27g P · kid-friendly
 - [One-Pan Light Beef & Mushroom Stroganoff (Greek Yogurt Sauce)](recipes/light-beef-mushroom-stroganoff-skillet.md) — `untested` · 30 min · 475 kcal · 42g P · kid-friendly
 - [Pasta alla Norcina](recipes/pasta-alla-norcina.md) — `untested` · 35 min · 1110 kcal · 39g P · kid-friendly
@@ -486,6 +504,8 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 ### date-night
 
 - [Drunken Cacio e Pepe](recipes/drunken-cacio-e-pepe.md) — `untested` · 30 min · 780 kcal · 21g P
+- [French Bistro Butter-Basted Steak with Red Wine Shallot Sauce](recipes/french-bistro-steak-red-wine-shallot-sauce.md) — `untested` · 35 min · 850 kcal · 67g P · kid-friendly
+- [French Bistro Steak au Poivre with Brandy Peppercorn Sauce](recipes/steak-au-poivre-brandy-peppercorn-sauce.md) — `untested` · 35 min · 960 kcal · 68g P · kid-friendly
 
 ### dessert
 
@@ -571,6 +591,8 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 - [Blues Hog Chicken with Garlic Spinach and Roasted Peppers (Air Fryer)](recipes/blues-hog-chicken-spinach-peppers.md) — `keeper` · 35 min · 395 kcal · 54g P · kid-friendly
 - [Broken Noodle Bolognese](recipes/broken-noodle-bolognese.md) — `untested` · 210 min · 860 kcal · 40g P
 - [Crispy Salmon with Coconut Rice & Crackle Sauce](recipes/crispy-salmon-coconut-rice-crackle-sauce.md) — `untested` · 35 min · 1160 kcal · 50g P · kid-friendly
+- [French Bistro Butter-Basted Steak with Red Wine Shallot Sauce](recipes/french-bistro-steak-red-wine-shallot-sauce.md) — `untested` · 35 min · 850 kcal · 67g P · kid-friendly
+- [French Bistro Steak au Poivre with Brandy Peppercorn Sauce](recipes/steak-au-poivre-brandy-peppercorn-sauce.md) — `untested` · 35 min · 960 kcal · 68g P · kid-friendly
 - [Hearty Roux-Thickened Chicken Noodle Soup](recipes/hearty-chicken-noodle-soup.md) — `untested` · 60 min · 535 kcal · 36g P · kid-friendly
 - [Mollz Ballz](recipes/mollz-ballz.md) — `untested` · 45 min · 875 kcal · 43g P · kid-friendly
 - [One-Pan Lean Beef & Zucchini "Cheeseburger" Pasta Skillet](recipes/lean-beef-zucchini-pasta-skillet.md) — `untested` · 35 min · 580 kcal · 44g P · kid-friendly
@@ -599,6 +621,8 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 ### low-carb
 
 - [Blues Hog Chicken with Garlic Spinach and Roasted Peppers (Air Fryer)](recipes/blues-hog-chicken-spinach-peppers.md) — `keeper` · 35 min · 395 kcal · 54g P · kid-friendly
+- [French Bistro Butter-Basted Steak with Red Wine Shallot Sauce](recipes/french-bistro-steak-red-wine-shallot-sauce.md) — `untested` · 35 min · 850 kcal · 67g P · kid-friendly
+- [French Bistro Steak au Poivre with Brandy Peppercorn Sauce](recipes/steak-au-poivre-brandy-peppercorn-sauce.md) — `untested` · 35 min · 960 kcal · 68g P · kid-friendly
 - [Le Grand Green Grilled Aioli](recipes/le-grand-green-grilled-aioli.md) — `untested` · 30 min · 600 kcal · 9g P · kid-friendly
 - [Skirt Steak with Juicy Tomatoes & Salsa Macha](recipes/skirt-steak-tomatoes-salsa-macha.md) — `untested` · 25 min · 755 kcal · 43g P · kid-friendly
 
@@ -658,6 +682,11 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 ### orzo
 
 - [One-Pan Lemon Herb Chicken & Orzo Skillet](recipes/lemon-herb-chicken-orzo-skillet.md) — `maybe` · 35 min · 485 kcal · 51g P · kid-friendly
+
+### pan-sauce
+
+- [French Bistro Butter-Basted Steak with Red Wine Shallot Sauce](recipes/french-bistro-steak-red-wine-shallot-sauce.md) — `untested` · 35 min · 850 kcal · 67g P · kid-friendly
+- [French Bistro Steak au Poivre with Brandy Peppercorn Sauce](recipes/steak-au-poivre-brandy-peppercorn-sauce.md) — `untested` · 35 min · 960 kcal · 68g P · kid-friendly
 
 ### pasta
 
@@ -810,6 +839,8 @@ Back to [README.md](README.md) · Jump to: [By Cuisine](#by-cuisine) · [By Stat
 
 ### steak
 
+- [French Bistro Butter-Basted Steak with Red Wine Shallot Sauce](recipes/french-bistro-steak-red-wine-shallot-sauce.md) — `untested` · 35 min · 850 kcal · 67g P · kid-friendly
+- [French Bistro Steak au Poivre with Brandy Peppercorn Sauce](recipes/steak-au-poivre-brandy-peppercorn-sauce.md) — `untested` · 35 min · 960 kcal · 68g P · kid-friendly
 - [Skirt Steak with Juicy Tomatoes & Salsa Macha](recipes/skirt-steak-tomatoes-salsa-macha.md) — `untested` · 25 min · 755 kcal · 43g P · kid-friendly
 - [Steakhouse Steak Sandwich (Reverse-Seared Ribeye)](recipes/steakhouse-ribeye-sandwich.md) — `keeper` · 60 min · 1240 kcal · 60g P
 
